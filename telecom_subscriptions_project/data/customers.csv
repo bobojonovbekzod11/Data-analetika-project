@@ -1,0 +1,1201 @@
+﻿customer_id,full_name,gender,birth_date,region_id,segment,signup_date,acquisition_channel
+1,Dilshod Abdullayev,Erkak,2000-06-20,3,Individual,2023-02-24,Onlayn
+2,Farrux Mamatov,Erkak,2009-01-13,6,Individual,2025-01-13,Onlayn
+3,Zilola Qodirova,Ayol,1983-09-17,1,Individual,2025-04-25,Onlayn
+4,Kamol Yusupov,Erkak,2004-03-15,10,Individual,2024-12-15,Offis
+5,Kamola Umarova,Ayol,2000-03-24,3,Individual,2024-12-31,Offis
+6,Sherzod Rahimov,Erkak,2005-11-10,3,Individual,2023-11-08,Onlayn
+7,Nargiza Saidova,Ayol,1980-01-10,11,Individual,2024-08-24,Onlayn
+8,Dilshod Ismoilov,Erkak,1977-08-25,8,Individual,2024-08-19,Reklama
+9,Jamshid Hasanov,Erkak,1992-06-11,1,Individual,2025-07-19,Reklama
+10,Dilshod Qodirov,Erkak,2007-06-24,7,Individual,2023-06-24,Offis
+11,Registon Cafe MChJ-40,,,11,Business,2025-09-16,Do'st tavsiyasi
+12,Zarina Ismoilova,Ayol,1993-11-04,1,Individual,2024-09-25,Offis
+13,Zilola Nazarova,Ayol,1969-10-24,5,Individual,2025-01-13,Offis
+14,Madina Ergasheva,Ayol,1989-08-26,12,Individual,2023-11-19,Reklama
+15,Sifat Print MChJ-94,,,4,Business,2024-06-19,Do'st tavsiyasi
+16,Sharq Logistika MChJ-55,,,6,Business,2023-10-07,Offis
+17,Otabek Sobirov,Erkak,1973-10-15,1,Individual,2023-02-05,Onlayn
+18,Barno Hasanova,Ayol,1999-01-17,5,Individual,2025-05-13,Offis
+19,Yangi Asr MChJ-21,,,12,Business,2024-08-03,Onlayn
+20,Humoyun Mamatov,Erkak,2002-08-30,1,Individual,2024-11-08,Onlayn
+21,Aziz Rasulov,Erkak,2002-04-10,5,Individual,2025-01-09,Onlayn
+22,Hilola Ergasheva,Ayol,2000-10-25,5,Individual,2024-01-20,Reklama
+23,Zamin Qurilish MChJ-37,,,6,Business,2023-06-25,Offis
+24,Nilufar Rahimova,Ayol,1973-08-17,1,Individual,2025-07-06,Onlayn
+25,Yangi Asr MChJ-5,,,12,Business,2025-08-07,Onlayn
+26,Jamshid Nazarov,Erkak,1992-02-17,11,Individual,2025-07-19,Reklama
+27,Humoyun Karimov,Erkak,1980-03-04,1,Individual,2023-11-28,Offis
+28,Sevara Umarova,Ayol,1968-10-01,1,Individual,2024-05-01,Offis
+29,Kamola Ergasheva,Ayol,2008-03-06,10,Individual,2024-03-06,Offis
+30,Mohira Sharipova,Ayol,1972-03-19,5,Individual,2023-06-27,Do'st tavsiyasi
+31,Hilola Xolmatova,Ayol,1993-09-21,5,Individual,2023-10-14,Offis
+32,Lola Hasanova,Ayol,1997-02-18,1,Individual,2025-04-11,Onlayn
+33,Jamshid Yusupov,Erkak,1995-10-23,14,Individual,2025-05-21,Offis
+34,Mohira Mamatova,Ayol,1976-01-23,8,Individual,2024-12-08,Do'st tavsiyasi
+35,Sevara Ismoilova,Ayol,1986-09-03,1,Individual,2025-05-01,Onlayn
+36,Zarina Rasulova,Ayol,2008-04-19,5,Individual,2025-04-18,Do'st tavsiyasi
+37,Sevara Saidova,Ayol,2002-12-20,1,Individual,2024-01-09,Offis
+38,Lola Mamatova,Ayol,1971-08-10,1,Individual,2024-07-23,Reklama
+39,Ulug'bek Nazarov,Erkak,1994-01-25,9,Individual,2025-03-30,Reklama
+40,Sardor Sobirov,Erkak,1979-03-10,12,Individual,2024-09-27,Offis
+41,Nilufar Yusupova,Ayol,2008-04-27,8,Individual,2024-04-27,Reklama
+42,Ipak Yo'li MChJ-20,,,10,Business,2023-12-10,Onlayn
+43,Nurbek Ismoilov,Erkak,1988-07-13,14,Individual,2024-12-03,Onlayn
+44,Mega Savdo MChJ-90,,,7,Business,2025-02-19,Reklama
+45,Malika Sobirova,Ayol,1989-03-06,4,Individual,2024-06-16,Reklama
+46,Iroda Mamatova,Ayol,1996-06-02,5,Individual,2024-10-01,Onlayn
+47,Durdona Saidova,Ayol,1978-04-01,2,Individual,2023-09-26,Do'st tavsiyasi
+48,Akmal Mamatov,Erkak,2002-02-09,2,Individual,2023-06-06,Onlayn
+49,Rustam Abdullayev,Erkak,1992-04-28,2,Individual,2024-02-12,Onlayn
+50,Sevara Qodirova,Ayol,2009-10-29,10,Individual,2025-10-29,Reklama
+51,Durdona Ismoilova,Ayol,1983-08-25,5,Individual,2024-11-03,Offis
+52,Hilola Sharipova,Ayol,1992-03-17,2,Individual,2023-05-27,Reklama
+53,Doniyor Umarov,Erkak,1992-05-08,8,Individual,2024-12-07,Do'st tavsiyasi
+54,Registon Cafe MChJ-59,,,3,Business,2024-01-23,Onlayn
+55,Shahzod Tursunov,Erkak,1986-01-01,2,Individual,2023-07-05,Onlayn
+56,Sitora Hasanova,Ayol,1996-08-19,7,Individual,2025-02-17,Offis
+57,Munisa Rahimova,Ayol,1991-09-02,14,Individual,2024-11-04,Onlayn
+58,Yulduz Abdullayeva,Ayol,1985-05-29,4,Individual,2024-07-27,Onlayn
+59,Sitora Karimova,Ayol,1998-11-02,14,Individual,2024-03-01,Onlayn
+60,Akmal Rasulov,Erkak,1983-01-11,2,Individual,2025-04-22,Onlayn
+61,Farrux Abdullayev,Erkak,1999-06-29,10,Individual,2023-11-14,Onlayn
+62,Sardor Saidov,Erkak,1987-07-19,2,Individual,2023-08-12,Onlayn
+63,Zarina Hasanova,Ayol,2008-07-04,5,Individual,2024-07-04,Offis
+64,Barno Mirzayeva,Ayol,2003-08-31,3,Individual,2024-05-29,Onlayn
+65,Malika Tursunova,Ayol,1981-12-04,5,Individual,2025-07-31,Reklama
+66,Durdona Normatova,Ayol,1989-12-20,10,Individual,2025-01-13,Do'st tavsiyasi
+67,Sifat Print MChJ-22,,,11,Business,2024-12-29,Offis
+68,Otabek Ismoilov,Erkak,1993-11-14,6,Individual,2024-09-24,Reklama
+69,Farrux Aliyev,Erkak,1993-10-17,2,Individual,2023-12-17,Onlayn
+70,Zilola Nazarova,Ayol,1996-08-02,4,Individual,2023-10-16,Offis
+71,Behzod Normatov,Erkak,1978-04-01,10,Individual,2023-01-23,Do'st tavsiyasi
+72,Dilnoza Atelye MChJ-57,,,1,Business,2024-12-23,Onlayn
+73,Sitora Ergasheva,Ayol,2009-05-15,11,Individual,2025-05-15,Do'st tavsiyasi
+74,Nur Servis MChJ-87,,,1,Business,2025-10-14,Offis
+75,Sabina Qodirova,Ayol,1985-11-09,7,Individual,2025-02-03,Offis
+76,Zilola Tursunova,Ayol,1987-08-12,3,Individual,2025-08-30,Reklama
+77,Sabina Abdullayeva,Ayol,1984-03-29,8,Individual,2024-11-16,Onlayn
+78,Eldor Saidov,Erkak,2005-10-20,7,Individual,2025-08-23,Do'st tavsiyasi
+79,Dilshod Mamatov,Erkak,1984-05-20,9,Individual,2023-02-18,Do'st tavsiyasi
+80,Sanjar Saidov,Erkak,1971-02-22,14,Individual,2024-01-11,Offis
+81,Kamola Ergasheva,Ayol,2000-07-17,1,Individual,2023-07-04,Do'st tavsiyasi
+82,Mohira Abdullayeva,Ayol,1996-11-17,14,Individual,2023-03-07,Do'st tavsiyasi
+83,Lola Sharipova,Ayol,2003-11-13,6,Individual,2024-12-28,Do'st tavsiyasi
+84,Humoyun Xolmatov,Erkak,1993-02-23,5,Individual,2023-11-03,Reklama
+85,Zilola Qodirova,Ayol,1985-02-12,1,Individual,2023-06-04,Onlayn
+86,Hilola Aliyeva,Ayol,2005-07-19,8,Individual,2025-07-25,Offis
+87,Humoyun Hasanov,Erkak,1971-03-26,8,Individual,2024-04-16,Reklama
+88,Kamola Karimova,Ayol,1995-05-28,3,Individual,2025-03-02,Do'st tavsiyasi
+89,Sifat Print MChJ-44,,,4,Business,2024-09-23,Onlayn
+90,Shahzod Rasulov,Erkak,1998-12-17,1,Individual,2025-04-17,Onlayn
+91,Sherzod Mirzayev,Erkak,2002-05-29,7,Individual,2024-08-12,Offis
+92,Nodir Hasanov,Erkak,1981-07-01,1,Individual,2024-06-18,Onlayn
+93,Rustam Ismoilov,Erkak,2008-06-05,1,Individual,2024-06-05,Offis
+94,Feruza Xolmatova,Ayol,1988-06-26,6,Individual,2024-11-17,Do'st tavsiyasi
+95,Dilshod Saidov,Erkak,1973-03-19,1,Individual,2025-01-09,Offis
+96,Yulduz Mamatova,Ayol,2009-04-17,8,Individual,2025-04-17,Onlayn
+97,Akmal Rasulov,Erkak,2008-11-20,3,Individual,2024-11-20,Do'st tavsiyasi
+98,Farrux Mamatov,Erkak,1997-05-25,9,Individual,2024-10-16,Reklama
+99,Kamol Rasulov,Erkak,1999-07-26,1,Individual,2024-08-29,Offis
+100,Feruza Saidova,Ayol,1993-10-28,6,Individual,2024-03-07,Offis
+101,Akmal Hasanov,Erkak,2008-01-08,4,Individual,2025-02-26,Reklama
+102,Sitora Qodirova,Ayol,1982-04-29,7,Individual,2024-09-19,Do'st tavsiyasi
+103,Nargiza Ismoilova,Ayol,1991-07-04,6,Individual,2025-08-01,Do'st tavsiyasi
+104,Iroda Rasulova,Ayol,1991-05-24,14,Individual,2025-03-17,Do'st tavsiyasi
+105,Shahzod Rahimov,Erkak,1982-07-31,2,Individual,2023-09-02,Reklama
+106,Humoyun Yusupov,Erkak,1984-12-15,3,Individual,2025-04-24,Reklama
+107,Baraka Food MChJ-43,,,10,Business,2025-09-17,Do'st tavsiyasi
+108,Registon Cafe MChJ-20,,,2,Business,2023-05-18,Offis
+109,Sifat Print MChJ-9,,,9,Business,2024-06-07,Onlayn
+110,Abdulla Sobirov,Erkak,1994-01-14,6,Individual,2024-06-17,Reklama
+111,Dilnoza Mirzayeva,Ayol,1983-04-26,1,Individual,2024-09-01,Do'st tavsiyasi
+112,Sabina Ismoilova,Ayol,1992-03-11,1,Individual,2024-03-10,Do'st tavsiyasi
+113,Quyosh Energo MChJ-6,,,9,Business,2023-10-19,Onlayn
+114,Doniyor Xolmatov,Erkak,1993-12-03,10,Individual,2024-01-21,Onlayn
+115,Madina Sobirova,Ayol,1971-10-14,9,Individual,2024-04-15,Onlayn
+116,Gulnora Rasulova,Ayol,1993-01-16,6,Individual,2024-02-12,Do'st tavsiyasi
+117,Dilshod Yusupov,Erkak,1989-05-01,9,Individual,2024-12-05,Offis
+118,Abdulla Tursunov,Erkak,2002-03-12,5,Individual,2024-04-19,Onlayn
+119,Shahnoza Sharipova,Ayol,1993-01-09,3,Individual,2023-12-26,Reklama
+120,Yulduz Qodirova,Ayol,1994-12-31,1,Individual,2024-07-02,Do'st tavsiyasi
+121,Sherzod Normatov,Erkak,2004-04-28,14,Individual,2023-11-14,Onlayn
+122,Silk Road Tour MChJ-62,,,14,Business,2024-02-15,Onlayn
+123,Humoyun Ergashev,Erkak,1988-11-12,2,Individual,2025-01-03,Do'st tavsiyasi
+124,Shahnoza Hasanova,Ayol,1994-08-09,10,Individual,2025-08-17,Do'st tavsiyasi
+125,Munisa Rahimova,Ayol,1989-07-01,7,Individual,2023-09-13,Do'st tavsiyasi
+126,Sabina Aliyeva,Ayol,1993-12-30,7,Individual,2024-08-23,Offis
+127,Rustam Xolmatov,Erkak,1993-10-10,2,Individual,2024-08-10,Offis
+128,Ipak Yo'li MChJ-54,,,4,Business,2024-01-25,Onlayn
+129,Feruza Normatova,Ayol,2008-08-23,5,Individual,2024-08-23,Offis
+130,Baraka Food MChJ-87,,,11,Business,2024-08-20,Reklama
+131,Timur Hasanov,Erkak,1993-11-24,4,Individual,2024-04-14,Do'st tavsiyasi
+132,Yangi Asr MChJ-47,,,14,Business,2024-04-21,Onlayn
+133,Eldor Sharipov,Erkak,1980-08-16,6,Individual,2024-03-05,Onlayn
+134,Humoyun Mamatov,Erkak,2000-10-15,3,Individual,2025-06-10,Onlayn
+135,Silk Road Tour MChJ-80,,,6,Business,2024-08-06,Onlayn
+136,Barno Umarova,Ayol,1969-06-24,4,Individual,2024-06-28,Do'st tavsiyasi
+137,Sitora Mirzayeva,Ayol,1993-06-17,3,Individual,2023-10-25,Do'st tavsiyasi
+138,Akmal Aliyev,Erkak,1984-09-10,6,Individual,2023-12-09,Onlayn
+139,Lola Qodirova,Ayol,1971-12-27,6,Individual,2024-01-23,Onlayn
+140,Nargiza Abdullayeva,Ayol,1996-05-23,6,Individual,2023-10-19,Onlayn
+141,Mega Savdo MChJ-88,,,8,Business,2024-06-01,Reklama
+142,Nurbek Yusupov,Erkak,1997-05-25,3,Individual,2025-10-15,Onlayn
+143,Gulnora Aliyeva,Ayol,1996-09-27,10,Individual,2023-03-15,Reklama
+144,Sabina Saidova,Ayol,1990-11-12,1,Individual,2023-07-02,Do'st tavsiyasi
+145,Yulduz Abdullayeva,Ayol,1993-04-10,3,Individual,2024-06-15,Offis
+146,Shahzod Qodirov,Erkak,1994-02-26,3,Individual,2025-10-07,Reklama
+147,Kamola Sharipova,Ayol,1994-03-17,12,Individual,2023-07-09,Reklama
+148,Nurbek Nazarov,Erkak,1998-12-12,8,Individual,2025-09-02,Reklama
+149,Otabek Xolmatov,Erkak,2006-01-21,2,Individual,2025-08-24,Onlayn
+150,Yulduz Aliyeva,Ayol,1993-04-08,6,Individual,2024-06-03,Onlayn
+151,Dilnoza Aliyeva,Ayol,2003-08-12,1,Individual,2025-09-20,Do'st tavsiyasi
+152,Lola Yusupova,Ayol,1997-12-23,10,Individual,2024-05-01,Onlayn
+153,Akmal Rasulov,Erkak,2005-08-21,1,Individual,2023-11-12,Offis
+154,Jasur Sobirov,Erkak,2009-09-23,8,Individual,2025-09-23,Reklama
+155,Dilnoza Atelye MChJ-8,,,6,Business,2024-06-26,Onlayn
+156,Jamshid Ergashev,Erkak,2009-06-12,2,Individual,2025-06-12,Reklama
+157,Sabina Mirzayeva,Ayol,1989-04-22,5,Individual,2024-06-15,Onlayn
+158,Sanjar Sobirov,Erkak,2001-07-29,9,Individual,2025-03-06,Reklama
+159,Zamin Qurilish MChJ-49,,,2,Business,2025-03-21,Onlayn
+160,Javohir Umarov,Erkak,1985-11-08,14,Individual,2024-03-11,Onlayn
+161,Kamola Ergasheva,Ayol,1993-01-13,3,Individual,2024-09-26,Offis
+162,Oltin Vodiy MChJ-34,,,8,Business,2025-07-22,Offis
+163,Nilufar Normatova,Ayol,1975-07-11,6,Individual,2023-12-08,Do'st tavsiyasi
+164,Nodir Rahimov,Erkak,1995-01-20,7,Individual,2024-10-04,Onlayn
+165,Malika Karimova,Ayol,2003-10-25,12,Individual,2025-09-20,Onlayn
+166,Nodir Tursunov,Erkak,1995-01-05,1,Individual,2025-09-25,Reklama
+167,Akmal Yusupov,Erkak,2003-11-27,2,Individual,2024-07-16,Onlayn
+168,Sherzod Umarov,Erkak,2009-07-17,1,Individual,2025-07-17,Offis
+169,Javohir Mamatov,Erkak,1978-02-23,10,Individual,2023-09-23,Onlayn
+170,Kamol Yusupov,Erkak,1975-09-16,4,Individual,2024-10-03,Reklama
+171,Malika Saidova,Ayol,1990-04-01,4,Individual,2025-10-07,Onlayn
+172,Sardor Saidov,Erkak,2002-11-09,2,Individual,2024-01-31,Onlayn
+173,Zamin Qurilish MChJ-14,,,3,Business,2024-02-14,Onlayn
+174,Lola Karimova,Ayol,1993-04-06,6,Individual,2023-06-06,Onlayn
+175,Nargiza Yusupova,Ayol,1980-01-27,3,Individual,2023-08-05,Onlayn
+176,Zilola Tursunova,Ayol,2000-09-02,6,Individual,2024-08-21,Onlayn
+177,Hilola Umarova,Ayol,1967-07-24,1,Individual,2025-10-24,Do'st tavsiyasi
+178,Lola Qodirova,Ayol,1981-08-31,3,Individual,2025-05-11,Reklama
+179,Humoyun Normatov,Erkak,1982-03-11,3,Individual,2024-06-26,Onlayn
+180,Zarina Rahimova,Ayol,1989-04-11,6,Individual,2024-11-26,Onlayn
+181,Bahor Tekstil MChJ-97,,,7,Business,2025-11-01,Offis
+182,Lola Rasulova,Ayol,2002-03-05,2,Individual,2025-02-16,Offis
+183,Timur Aliyev,Erkak,2003-06-03,1,Individual,2025-10-13,Onlayn
+184,Turon Market MChJ-83,,,1,Business,2025-03-09,Onlayn
+185,Sabina Ismoilova,Ayol,1975-05-23,5,Individual,2024-06-14,Reklama
+186,Barno Yusupova,Ayol,2007-01-14,2,Individual,2023-01-14,Do'st tavsiyasi
+187,Munisa Abdullayeva,Ayol,2000-05-07,4,Individual,2024-02-19,Do'st tavsiyasi
+188,Sherzod Aliyev,Erkak,1982-07-05,1,Individual,2023-05-26,Onlayn
+189,Sanjar Ismoilov,Erkak,1985-07-22,13,Individual,2025-09-07,Offis
+190,Yangi Asr MChJ-65,,,9,Business,2023-08-02,Onlayn
+191,Shahzod Nazarov,Erkak,1998-11-19,2,Individual,2025-05-23,Offis
+192,Nurbek Rasulov,Erkak,1994-01-08,3,Individual,2025-06-16,Do'st tavsiyasi
+193,Farrux Abdullayev,Erkak,1990-03-21,3,Individual,2024-07-07,Do'st tavsiyasi
+194,Abdulla Qodirov,Erkak,1998-10-20,2,Individual,2023-10-25,Offis
+195,Dilshod Sobirov,Erkak,1961-09-02,12,Individual,2024-09-08,Onlayn
+196,Eldor Ergashev,Erkak,2008-03-24,5,Individual,2024-06-02,Onlayn
+197,Sabina Qodirova,Ayol,1980-12-25,1,Individual,2025-07-07,Onlayn
+198,Yulduz Rahimova,Ayol,2006-06-01,10,Individual,2023-07-25,Onlayn
+199,Madina Qodirova,Ayol,1992-08-16,3,Individual,2025-08-06,Do'st tavsiyasi
+200,Nur Servis MChJ-67,,,1,Business,2024-08-03,Onlayn
+201,Sharq Logistika MChJ-49,,,11,Business,2024-02-19,Offis
+202,Silk Road Tour MChJ-28,,,5,Business,2025-01-13,Reklama
+203,Bahor Tekstil MChJ-45,,,6,Business,2025-04-15,Do'st tavsiyasi
+204,Shahnoza Ergasheva,Ayol,1981-07-12,10,Individual,2025-02-18,Reklama
+205,Nodir Karimov,Erkak,1965-10-14,2,Individual,2024-05-04,Do'st tavsiyasi
+206,Aziz Saidov,Erkak,1994-06-11,1,Individual,2025-05-01,Do'st tavsiyasi
+207,Shahzod Yusupov,Erkak,1996-11-07,6,Individual,2025-01-04,Do'st tavsiyasi
+208,Jasur Nazarov,Erkak,1978-02-01,7,Individual,2023-04-30,Onlayn
+209,Otabek Normatov,Erkak,1977-09-20,8,Individual,2023-07-11,Reklama
+210,Nilufar Ergasheva,Ayol,1996-03-25,1,Individual,2025-05-02,Onlayn
+211,Zilola Mamatova,Ayol,1994-04-29,3,Individual,2024-10-28,Do'st tavsiyasi
+212,Abdulla Qodirov,Erkak,1997-07-07,3,Individual,2025-09-04,Onlayn
+213,Durdona Yusupova,Ayol,1993-11-25,10,Individual,2025-08-02,Onlayn
+214,Dilshod Karimov,Erkak,1992-10-17,2,Individual,2025-05-03,Onlayn
+215,Ozoda Rahimova,Ayol,1984-10-20,14,Individual,2023-10-23,Onlayn
+216,Doniyor Mirzayev,Erkak,1993-04-28,6,Individual,2025-04-11,Offis
+217,Durdona Rasulova,Ayol,1993-01-01,8,Individual,2025-05-28,Offis
+218,Farrux Aliyev,Erkak,1987-06-14,14,Individual,2024-09-28,Onlayn
+219,Sardor Nazarov,Erkak,1980-01-03,10,Individual,2023-11-03,Onlayn
+220,Mega Savdo MChJ-2,,,9,Business,2023-06-18,Onlayn
+221,Aziz Yusupov,Erkak,1992-07-29,6,Individual,2023-05-25,Offis
+222,Silk Road Tour MChJ-51,,,5,Business,2025-09-11,Reklama
+223,Doniyor Aliyev,Erkak,2007-08-17,6,Individual,2023-08-17,Do'st tavsiyasi
+224,Eldor Qodirov,Erkak,1992-09-13,6,Individual,2025-11-10,Onlayn
+225,Dilnoza Atelye MChJ-36,,,1,Business,2024-11-25,Reklama
+226,Registon Cafe MChJ-95,,,3,Business,2025-01-19,Reklama
+227,Iroda Qodirova,Ayol,1990-04-03,1,Individual,2025-07-05,Offis
+228,Dilnoza Yusupova,Ayol,1992-12-25,3,Individual,2024-08-17,Onlayn
+229,Dilnoza Karimova,Ayol,1980-12-01,1,Individual,2024-03-19,Offis
+230,Nargiza Ismoilova,Ayol,1978-02-14,3,Individual,2024-11-15,Onlayn
+231,Sevara Mamatova,Ayol,1988-05-23,6,Individual,2025-08-13,Reklama
+232,Doniyor Mamatov,Erkak,2000-08-05,3,Individual,2023-09-26,Onlayn
+233,Nigora Karimova,Ayol,1993-08-01,10,Individual,2025-10-14,Reklama
+234,Ulug'bek Mamatov,Erkak,1983-01-10,6,Individual,2024-04-27,Reklama
+235,Eldor Ismoilov,Erkak,1994-04-29,1,Individual,2025-10-05,Reklama
+236,Javohir Sobirov,Erkak,2004-05-29,1,Individual,2023-08-27,Offis
+237,Sharq Logistika MChJ-7,,,10,Business,2024-11-01,Do'st tavsiyasi
+238,Mega Savdo MChJ-61,,,3,Business,2023-09-13,Onlayn
+239,Nigora Rasulova,Ayol,1993-01-21,5,Individual,2024-04-17,Do'st tavsiyasi
+240,Eldor Ergashev,Erkak,1971-06-03,2,Individual,2025-04-19,Reklama
+241,Yangi Asr MChJ-74,,,8,Business,2025-08-24,Offis
+242,Dilshod Rahimov,Erkak,2009-11-01,14,Individual,2025-11-01,Offis
+243,Zarina Xolmatova,Ayol,1975-02-21,4,Individual,2023-05-01,Onlayn
+244,Dilnoza Atelye MChJ-37,,,9,Business,2023-06-23,Onlayn
+245,Dilnoza Mirzayeva,Ayol,1984-05-14,7,Individual,2024-12-15,Offis
+246,Sherzod Tursunov,Erkak,1997-05-09,5,Individual,2024-01-15,Do'st tavsiyasi
+247,Bahor Tekstil MChJ-95,,,12,Business,2024-06-29,Reklama
+248,Otabek Umarov,Erkak,1986-03-06,9,Individual,2024-05-22,Onlayn
+249,Hilola Rasulova,Ayol,1997-04-25,2,Individual,2025-02-10,Offis
+250,Dilnoza Ismoilova,Ayol,1980-07-07,3,Individual,2025-02-17,Do'st tavsiyasi
+251,Nargiza Ismoilova,Ayol,2008-01-03,7,Individual,2025-10-18,Do'st tavsiyasi
+252,Feruza Ergasheva,Ayol,1986-04-04,2,Individual,2024-03-27,Onlayn
+253,Rustam Saidov,Erkak,2000-12-22,1,Individual,2024-02-03,Reklama
+254,Yulduz Xolmatova,Ayol,1999-09-25,11,Individual,2025-04-27,Onlayn
+255,Jamshid Hasanov,Erkak,2007-10-13,2,Individual,2024-11-01,Do'st tavsiyasi
+256,Jamshid Xolmatov,Erkak,1995-12-25,8,Individual,2024-07-28,Onlayn
+257,Ulug'bek Umarov,Erkak,1996-12-15,1,Individual,2023-07-09,Offis
+258,Nargiza Xolmatova,Ayol,1986-04-17,4,Individual,2023-10-17,Offis
+259,Dilshod Sharipov,Erkak,1995-12-09,9,Individual,2023-08-29,Offis
+260,Aziz Karimov,Erkak,1998-07-30,11,Individual,2025-10-03,Onlayn
+261,Mohira Tursunova,Ayol,1997-01-14,3,Individual,2024-02-03,Reklama
+262,Javohir Karimov,Erkak,1996-07-16,8,Individual,2023-11-18,Offis
+263,Baraka Food MChJ-3,,,7,Business,2025-11-10,Offis
+264,Yulduz Abdullayeva,Ayol,1995-09-13,1,Individual,2025-02-14,Reklama
+265,Ulug'bek Umarov,Erkak,2005-04-20,1,Individual,2023-07-09,Offis
+266,Aziz Karimov,Erkak,2004-03-15,5,Individual,2025-02-16,Offis
+267,Sabina Nazarova,Ayol,2009-03-20,1,Individual,2025-03-20,Reklama
+268,Aziz Tursunov,Erkak,1983-05-01,1,Individual,2024-06-14,Do'st tavsiyasi
+269,Bahor Tekstil MChJ-52,,,2,Business,2025-06-09,Reklama
+270,Bobur Sobirov,Erkak,1979-08-02,13,Individual,2023-04-19,Do'st tavsiyasi
+271,Ozoda Abdullayeva,Ayol,1998-11-30,11,Individual,2025-03-24,Onlayn
+272,Sitora Ergasheva,Ayol,1996-08-23,14,Individual,2023-11-13,Do'st tavsiyasi
+273,Doniyor Ismoilov,Erkak,2006-10-02,6,Individual,2025-08-15,Do'st tavsiyasi
+274,Lola Nazarova,Ayol,1980-07-17,5,Individual,2024-01-12,Reklama
+275,Yangi Asr MChJ-1,,,1,Business,2024-05-22,Do'st tavsiyasi
+276,Durdona Hasanova,Ayol,1986-10-19,9,Individual,2025-06-18,Onlayn
+277,Zarina Ergasheva,Ayol,1993-09-07,3,Individual,2023-01-08,Offis
+278,Kamol Xolmatov,Erkak,1987-02-17,10,Individual,2023-11-04,Onlayn
+279,Ulug'bek Karimov,Erkak,1995-06-19,14,Individual,2025-01-20,Offis
+280,Mohira Sharipova,Ayol,1993-04-05,5,Individual,2025-08-07,Do'st tavsiyasi
+281,Javohir Umarov,Erkak,1998-08-23,10,Individual,2025-02-28,Offis
+282,Yulduz Hasanova,Ayol,1998-03-31,7,Individual,2024-10-31,Offis
+283,Akmal Saidov,Erkak,1988-05-29,8,Individual,2023-10-17,Do'st tavsiyasi
+284,Barno Rahimova,Ayol,1988-11-23,4,Individual,2025-01-10,Reklama
+285,Nurbek Umarov,Erkak,1994-01-20,7,Individual,2025-03-03,Onlayn
+286,Malika Xolmatova,Ayol,1983-12-14,6,Individual,2023-07-25,Onlayn
+287,Madina Xolmatova,Ayol,2009-07-04,3,Individual,2025-07-04,Onlayn
+288,Shahnoza Sharipova,Ayol,1996-06-15,3,Individual,2025-01-25,Offis
+289,Jasur Xolmatov,Erkak,2007-01-26,6,Individual,2025-08-26,Onlayn
+290,Sitora Yusupova,Ayol,1977-10-12,7,Individual,2024-02-01,Offis
+291,Mirzo Tursunov,Erkak,1975-07-16,9,Individual,2025-10-25,Reklama
+292,Yulduz Abdullayeva,Ayol,1988-10-17,3,Individual,2024-05-23,Onlayn
+293,Dilnoza Atelye MChJ-88,,,1,Business,2025-09-15,Onlayn
+294,Zarina Aliyeva,Ayol,1985-10-17,1,Individual,2024-09-26,Onlayn
+295,Abdulla Sharipov,Erkak,1993-04-26,1,Individual,2024-10-17,Do'st tavsiyasi
+296,Otabek Ismoilov,Erkak,1988-11-05,10,Individual,2025-08-27,Reklama
+297,Yulduz Yusupova,Ayol,1971-01-10,6,Individual,2024-07-18,Onlayn
+298,Rustam Normatov,Erkak,2005-07-21,1,Individual,2024-01-20,Onlayn
+299,Silk Road Tour MChJ-83,,,2,Business,2023-12-08,Reklama
+300,Doniyor Sharipov,Erkak,1986-06-20,6,Individual,2024-02-11,Offis
+301,Abdulla Mamatov,Erkak,2004-05-20,11,Individual,2025-03-24,Onlayn
+302,Sitora Ergasheva,Ayol,1983-12-30,3,Individual,2025-03-29,Do'st tavsiyasi
+303,Mirzo Normatov,Erkak,1987-09-24,6,Individual,2023-08-30,Do'st tavsiyasi
+304,Jasur Xolmatov,Erkak,1992-07-11,12,Individual,2024-05-06,Do'st tavsiyasi
+305,Nodir Saidov,Erkak,2008-04-25,4,Individual,2024-04-25,Onlayn
+306,Nodir Saidov,Erkak,1973-10-10,1,Individual,2023-08-05,Offis
+307,Ozoda Umarova,Ayol,2005-07-29,5,Individual,2025-03-17,Offis
+308,Nodir Mirzayev,Erkak,1999-03-13,1,Individual,2023-08-15,Do'st tavsiyasi
+309,Registon Cafe MChJ-62,,,14,Business,2024-07-07,Reklama
+310,Nigora Sharipova,Ayol,1997-09-09,8,Individual,2023-12-29,Onlayn
+311,Sanjar Ergashev,Erkak,1994-09-23,5,Individual,2023-06-11,Reklama
+312,Sevara Normatova,Ayol,1988-10-14,11,Individual,2024-06-08,Offis
+313,Hilola Hasanova,Ayol,2001-05-05,10,Individual,2023-11-23,Onlayn
+314,Turon Market MChJ-53,,,7,Business,2025-01-17,Reklama
+315,Humoyun Hasanov,Erkak,1988-05-14,7,Individual,2024-01-10,Onlayn
+316,Farrux Ismoilov,Erkak,2004-11-16,7,Individual,2025-07-14,Do'st tavsiyasi
+317,Dilnoza Atelye MChJ-12,,,7,Business,2024-05-07,Offis
+318,Hilola Ergasheva,Ayol,1998-08-26,13,Individual,2025-03-21,Offis
+319,Behzod Ismoilov,Erkak,1964-02-17,2,Individual,2024-09-11,Offis
+320,Nodir Karimov,Erkak,1992-06-05,4,Individual,2025-01-31,Onlayn
+321,Munisa Karimova,Ayol,1996-01-23,2,Individual,2024-12-04,Offis
+322,Barno Rasulova,Ayol,1978-12-08,11,Individual,2025-10-09,Offis
+323,Baraka Food MChJ-90,,,14,Business,2024-12-29,Offis
+324,Ulug'bek Xolmatov,Erkak,1995-06-14,1,Individual,2025-06-14,Do'st tavsiyasi
+325,Shahnoza Nazarova,Ayol,1988-05-10,8,Individual,2023-10-17,Do'st tavsiyasi
+326,Ulug'bek Qodirov,Erkak,1984-05-05,6,Individual,2025-04-25,Reklama
+327,Nodir Sobirov,Erkak,2004-06-16,6,Individual,2023-11-11,Reklama
+328,Eldor Mamatov,Erkak,1990-04-09,1,Individual,2025-02-17,Reklama
+329,Kamola Mirzayeva,Ayol,1992-09-23,4,Individual,2024-06-11,Offis
+330,Ulug'bek Karimov,Erkak,1984-07-09,1,Individual,2024-04-29,Reklama
+331,Jasur Umarov,Erkak,1986-12-11,4,Individual,2024-10-29,Onlayn
+332,Abdulla Mamatov,Erkak,2001-08-25,1,Individual,2023-02-15,Do'st tavsiyasi
+333,Sharq Logistika MChJ-22,,,5,Business,2024-12-10,Onlayn
+334,Baraka Food MChJ-38,,,3,Business,2024-03-22,Reklama
+335,Otabek Karimov,Erkak,1986-01-07,5,Individual,2024-09-14,Onlayn
+336,Sitora Yusupova,Ayol,1985-11-21,1,Individual,2024-07-30,Onlayn
+337,Aziz Rahimov,Erkak,2002-10-13,1,Individual,2024-07-01,Reklama
+338,Sitora Hasanova,Ayol,2008-11-25,7,Individual,2024-11-25,Onlayn
+339,Timur Aliyev,Erkak,1992-07-03,1,Individual,2024-02-09,Onlayn
+340,Zarina Sobirova,Ayol,1989-10-13,4,Individual,2023-01-21,Onlayn
+341,Feruza Hasanova,Ayol,1986-10-26,8,Individual,2023-12-01,Do'st tavsiyasi
+342,Sharq Logistika MChJ-14,,,6,Business,2023-04-05,Offis
+343,Kamola Rasulova,Ayol,2002-01-09,9,Individual,2024-06-08,Onlayn
+344,Malika Abdullayeva,Ayol,1975-06-07,2,Individual,2025-08-18,Offis
+345,Bahor Tekstil MChJ-88,,,2,Business,2025-01-27,Offis
+346,Bobur Nazarov,Erkak,1994-01-15,1,Individual,2024-04-08,Offis
+347,Sifat Print MChJ-89,,,9,Business,2023-03-25,Offis
+348,Timur Tursunov,Erkak,1998-09-24,7,Individual,2025-11-12,Onlayn
+349,Ulug'bek Rasulov,Erkak,2008-04-06,1,Individual,2024-04-06,Onlayn
+350,Sardor Ergashev,Erkak,1987-05-23,6,Individual,2025-07-25,Offis
+351,Shahnoza Ergasheva,Ayol,1983-04-19,8,Individual,2023-11-30,Onlayn
+352,Sharq Logistika MChJ-23,,,1,Business,2025-01-21,Do'st tavsiyasi
+353,Aziz Umarov,Erkak,2005-01-24,3,Individual,2023-12-19,Do'st tavsiyasi
+354,Sitora Rahimova,Ayol,2009-05-22,1,Individual,2025-05-22,Onlayn
+355,Abdulla Ismoilov,Erkak,2004-06-18,2,Individual,2024-05-04,Do'st tavsiyasi
+356,Yangi Asr MChJ-44,,,6,Business,2025-05-20,Reklama
+357,Iroda Xolmatova,Ayol,1997-07-22,4,Individual,2025-07-05,Reklama
+358,Akmal Sharipov,Erkak,1985-08-13,4,Individual,2024-07-05,Reklama
+359,Kamola Tursunova,Ayol,1991-03-26,1,Individual,2024-11-01,Reklama
+360,Ozoda Ismoilova,Ayol,2009-09-06,8,Individual,2025-09-06,Offis
+361,Kamola Sobirova,Ayol,1990-08-16,12,Individual,2025-05-10,Offis
+362,Rustam Ergashev,Erkak,1993-02-26,1,Individual,2024-02-10,Onlayn
+363,Sanjar Mirzayev,Erkak,1997-03-17,5,Individual,2024-03-14,Do'st tavsiyasi
+364,Sherzod Yusupov,Erkak,1992-07-23,6,Individual,2024-05-14,Onlayn
+365,Timur Sharipov,Erkak,1980-06-12,8,Individual,2025-01-18,Reklama
+366,Bobur Rahimov,Erkak,1989-12-25,8,Individual,2023-08-26,Reklama
+367,Javohir Hasanov,Erkak,1975-11-19,8,Individual,2024-03-10,Offis
+368,Oltin Vodiy MChJ-33,,,7,Business,2024-11-12,Offis
+369,Registon Cafe MChJ-85,,,3,Business,2024-05-07,Onlayn
+370,Hilola Hasanova,Ayol,1985-12-14,12,Individual,2025-03-08,Onlayn
+371,Doniyor Saidov,Erkak,1988-12-22,3,Individual,2025-10-27,Offis
+372,Humoyun Nazarov,Erkak,2000-10-24,4,Individual,2023-05-30,Do'st tavsiyasi
+373,Humoyun Tursunov,Erkak,1995-12-07,1,Individual,2023-10-20,Onlayn
+374,Nurbek Xolmatov,Erkak,1984-03-15,1,Individual,2025-07-01,Reklama
+375,Hilola Mamatova,Ayol,1998-04-05,2,Individual,2023-06-25,Offis
+376,Gulnora Mirzayeva,Ayol,1998-06-28,5,Individual,2025-07-06,Do'st tavsiyasi
+377,Barno Xolmatova,Ayol,1992-07-08,10,Individual,2025-11-02,Do'st tavsiyasi
+378,Nodir Abdullayev,Erkak,2008-05-13,13,Individual,2024-05-13,Do'st tavsiyasi
+379,Nigora Mirzayeva,Ayol,1985-10-26,1,Individual,2024-12-26,Offis
+380,Madina Ergasheva,Ayol,1978-03-05,5,Individual,2025-08-25,Onlayn
+381,Kamol Abdullayev,Erkak,1979-01-23,2,Individual,2024-07-12,Do'st tavsiyasi
+382,Dilnoza Ismoilova,Ayol,1979-11-04,1,Individual,2024-12-09,Onlayn
+383,Javohir Karimov,Erkak,1999-06-02,1,Individual,2024-12-22,Onlayn
+384,Nigora Sobirova,Ayol,2004-11-04,6,Individual,2023-11-29,Reklama
+385,Jasur Mamatov,Erkak,1984-12-16,3,Individual,2023-04-14,Do'st tavsiyasi
+386,Dilnoza Yusupova,Ayol,1989-08-06,5,Individual,2023-09-21,Offis
+387,Sitora Umarova,Ayol,2002-03-12,3,Individual,2025-07-18,Do'st tavsiyasi
+388,Mohira Sharipova,Ayol,1987-03-20,13,Individual,2025-02-17,Onlayn
+389,Aziz Abdullayev,Erkak,1997-11-12,3,Individual,2023-11-23,Reklama
+390,Aziz Umarov,Erkak,1994-04-19,6,Individual,2024-03-12,Offis
+391,Javohir Xolmatov,Erkak,1999-09-02,14,Individual,2024-10-30,Offis
+392,Nigora Sobirova,Ayol,1988-03-10,10,Individual,2024-07-18,Offis
+393,Dilshod Saidov,Erkak,1994-04-26,9,Individual,2025-09-05,Offis
+394,Shahzod Sobirov,Erkak,1971-11-14,10,Individual,2024-02-14,Offis
+395,Yangi Asr MChJ-4,,,1,Business,2023-10-19,Onlayn
+396,Nodir Tursunov,Erkak,1979-06-30,8,Individual,2024-03-05,Offis
+397,Nodir Aliyev,Erkak,1972-11-01,11,Individual,2024-03-11,Onlayn
+398,Aziz Sharipov,Erkak,1988-05-28,1,Individual,2024-01-06,Offis
+399,Hilola Xolmatova,Ayol,1995-04-12,1,Individual,2024-11-03,Offis
+400,Hilola Qodirova,Ayol,1993-07-07,7,Individual,2025-08-14,Onlayn
+401,Zilola Rasulova,Ayol,1997-06-02,1,Individual,2024-07-23,Reklama
+402,Ulug'bek Abdullayev,Erkak,1976-06-22,5,Individual,2024-03-02,Do'st tavsiyasi
+403,Turon Market MChJ-72,,,9,Business,2025-06-11,Onlayn
+404,Shahnoza Mamatova,Ayol,2009-10-24,4,Individual,2025-10-24,Do'st tavsiyasi
+405,Durdona Hasanova,Ayol,1979-07-30,1,Individual,2025-06-28,Onlayn
+406,Sardor Umarov,Erkak,1983-01-20,3,Individual,2025-06-13,Offis
+407,Mohira Qodirova,Ayol,2008-10-31,12,Individual,2024-10-31,Offis
+408,Zilola Aliyeva,Ayol,1984-08-28,6,Individual,2023-01-04,Onlayn
+409,Kamola Sobirova,Ayol,1997-08-09,2,Individual,2024-08-01,Offis
+410,Sardor Tursunov,Erkak,1998-10-05,5,Individual,2024-08-12,Offis
+411,Humoyun Sharipov,Erkak,2000-05-28,3,Individual,2024-07-07,Offis
+412,Barno Qodirova,Ayol,1980-08-21,1,Individual,2023-03-11,Reklama
+413,Sherzod Normatov,Erkak,1982-02-23,11,Individual,2023-05-17,Onlayn
+414,Ulug'bek Rasulov,Erkak,2004-12-28,6,Individual,2025-08-25,Reklama
+415,Munisa Ismoilova,Ayol,1992-10-20,1,Individual,2024-10-25,Offis
+416,Nargiza Sharipova,Ayol,1994-07-28,9,Individual,2023-05-15,Reklama
+417,Rustam Yusupov,Erkak,1970-04-17,9,Individual,2024-08-10,Onlayn
+418,Dilnoza Saidova,Ayol,1990-07-02,6,Individual,2023-09-08,Do'st tavsiyasi
+419,Nodir Sobirov,Erkak,1997-08-19,5,Individual,2025-03-04,Reklama
+420,Registon Cafe MChJ-56,,,7,Business,2025-09-06,Reklama
+421,Mirzo Mamatov,Erkak,1989-11-01,7,Individual,2024-07-18,Offis
+422,Sevara Aliyeva,Ayol,2004-12-06,7,Individual,2024-09-18,Offis
+423,Eldor Mamatov,Erkak,1990-06-21,1,Individual,2025-10-10,Offis
+424,Nilufar Ismoilova,Ayol,1998-12-21,7,Individual,2025-04-30,Reklama
+425,Behzod Mirzayev,Erkak,1985-02-27,1,Individual,2023-09-21,Reklama
+426,Zamin Qurilish MChJ-58,,,6,Business,2023-05-10,Offis
+427,Ozoda Sobirova,Ayol,1978-07-03,8,Individual,2023-01-12,Do'st tavsiyasi
+428,Yulduz Aliyeva,Ayol,2004-05-14,14,Individual,2024-09-28,Do'st tavsiyasi
+429,Akmal Mirzayev,Erkak,1981-02-13,4,Individual,2023-03-20,Offis
+430,Sanjar Aliyev,Erkak,2008-11-21,5,Individual,2024-11-21,Onlayn
+431,Yulduz Hasanova,Ayol,1990-10-10,7,Individual,2023-10-30,Onlayn
+432,Sharq Logistika MChJ-81,,,1,Business,2025-02-28,Offis
+433,Sardor Umarov,Erkak,2007-06-24,5,Individual,2023-06-24,Reklama
+434,Shahzod Tursunov,Erkak,1982-11-27,3,Individual,2024-11-21,Offis
+435,Madina Karimova,Ayol,1966-03-25,1,Individual,2024-04-24,Reklama
+436,Mohira Nazarova,Ayol,1989-06-20,3,Individual,2023-08-10,Do'st tavsiyasi
+437,Nodir Abdullayev,Erkak,2006-02-14,2,Individual,2023-01-15,Offis
+438,Jamshid Rahimov,Erkak,2007-07-27,5,Individual,2025-09-01,Do'st tavsiyasi
+439,Otabek Karimov,Erkak,1995-11-30,1,Individual,2023-06-22,Onlayn
+440,Eldor Nazarov,Erkak,1989-12-08,8,Individual,2023-06-13,Offis
+441,Doniyor Qodirov,Erkak,1984-01-01,5,Individual,2024-04-22,Reklama
+442,Doniyor Sharipov,Erkak,1992-05-09,11,Individual,2024-03-22,Reklama
+443,Iroda Nazarova,Ayol,1991-05-24,1,Individual,2024-07-20,Reklama
+444,Yangi Asr MChJ-5,,,8,Business,2025-11-07,Offis
+445,Bahor Tekstil MChJ-28,,,7,Business,2025-04-16,Onlayn
+446,Farrux Rasulov,Erkak,1980-10-19,8,Individual,2025-07-16,Onlayn
+447,Sitora Rahimova,Ayol,1997-11-09,1,Individual,2025-07-19,Do'st tavsiyasi
+448,Dilnoza Abdullayeva,Ayol,1975-02-08,5,Individual,2025-09-18,Do'st tavsiyasi
+449,Sevara Hasanova,Ayol,1982-11-07,1,Individual,2025-05-04,Do'st tavsiyasi
+450,Yangi Asr MChJ-16,,,5,Business,2024-03-23,Onlayn
+451,Javohir Rasulov,Erkak,1983-12-06,14,Individual,2025-02-21,Offis
+452,Nur Servis MChJ-67,,,1,Business,2023-08-16,Offis
+453,Yangi Asr MChJ-83,,,10,Business,2025-05-29,Onlayn
+454,Akmal Ismoilov,Erkak,1989-11-06,5,Individual,2024-10-10,Do'st tavsiyasi
+455,Otabek Nazarov,Erkak,1998-05-22,1,Individual,2023-09-26,Onlayn
+456,Timur Rasulov,Erkak,1998-06-04,14,Individual,2025-01-27,Offis
+457,Sabina Aliyeva,Ayol,1991-08-31,8,Individual,2023-01-14,Onlayn
+458,Mirzo Normatov,Erkak,1987-10-12,5,Individual,2025-08-28,Onlayn
+459,Nur Servis MChJ-99,,,6,Business,2025-01-05,Onlayn
+460,Lola Tursunova,Ayol,1995-06-17,13,Individual,2024-12-02,Onlayn
+461,Iroda Sobirova,Ayol,1988-10-21,2,Individual,2024-10-22,Offis
+462,Registon Cafe MChJ-68,,,5,Business,2023-10-26,Do'st tavsiyasi
+463,Akmal Mamatov,Erkak,1999-11-24,6,Individual,2024-04-30,Offis
+464,Mohira Ismoilova,Ayol,2009-04-01,5,Individual,2025-06-26,Offis
+465,Barno Abdullayeva,Ayol,1990-12-19,10,Individual,2024-10-26,Onlayn
+466,Dilnoza Aliyeva,Ayol,1994-05-03,3,Individual,2023-04-10,Onlayn
+467,Nilufar Qodirova,Ayol,1975-12-24,10,Individual,2024-02-22,Onlayn
+468,Javohir Hasanov,Erkak,2006-03-03,1,Individual,2023-06-19,Offis
+469,Sifat Print MChJ-45,,,12,Business,2025-06-12,Onlayn
+470,Sherzod Tursunov,Erkak,2005-10-03,1,Individual,2025-03-08,Do'st tavsiyasi
+471,Oltin Vodiy MChJ-26,,,8,Business,2025-05-05,Offis
+472,Dilnoza Atelye MChJ-16,,,8,Business,2025-01-29,Reklama
+473,Nodir Mamatov,Erkak,1973-02-22,8,Individual,2024-08-26,Offis
+474,Quyosh Energo MChJ-65,,,12,Business,2025-03-22,Reklama
+475,Zilola Rasulova,Ayol,1983-03-20,4,Individual,2024-09-08,Onlayn
+476,Yulduz Rasulova,Ayol,1988-10-24,3,Individual,2023-07-06,Onlayn
+477,Bobur Tursunov,Erkak,1980-12-20,4,Individual,2025-02-02,Offis
+478,Nilufar Mamatova,Ayol,2006-04-09,4,Individual,2023-11-23,Reklama
+479,Shahzod Normatov,Erkak,2000-11-18,5,Individual,2023-08-15,Offis
+480,Nargiza Aliyeva,Ayol,1996-05-17,4,Individual,2025-10-22,Offis
+481,Nurbek Rahimov,Erkak,1994-06-01,3,Individual,2023-12-25,Offis
+482,Ulug'bek Sobirov,Erkak,1980-10-10,11,Individual,2025-05-09,Do'st tavsiyasi
+483,Nilufar Normatova,Ayol,1979-06-26,5,Individual,2025-07-13,Offis
+484,Nurbek Xolmatov,Erkak,1999-01-23,3,Individual,2023-07-22,Offis
+485,Dilnoza Rasulova,Ayol,1982-07-31,1,Individual,2023-07-05,Offis
+486,Turon Market MChJ-74,,,6,Business,2024-02-22,Onlayn
+487,Shahnoza Normatova,Ayol,2007-09-08,3,Individual,2023-09-08,Offis
+488,Abdulla Xolmatov,Erkak,2008-12-20,14,Individual,2024-12-20,Onlayn
+489,Shahnoza Sobirova,Ayol,2004-04-03,3,Individual,2024-08-29,Do'st tavsiyasi
+490,Nilufar Hasanova,Ayol,1981-12-17,14,Individual,2023-11-01,Do'st tavsiyasi
+491,Mohira Sobirova,Ayol,2000-03-19,2,Individual,2024-07-20,Do'st tavsiyasi
+492,Aziz Nazarov,Erkak,1972-07-30,1,Individual,2024-05-24,Offis
+493,Yangi Asr MChJ-23,,,3,Business,2025-05-18,Onlayn
+494,Baraka Food MChJ-85,,,11,Business,2025-10-08,Onlayn
+495,Ozoda Yusupova,Ayol,1991-06-10,9,Individual,2024-11-09,Onlayn
+496,Munisa Rahimova,Ayol,1987-03-15,5,Individual,2025-10-20,Reklama
+497,Malika Sharipova,Ayol,1973-09-01,8,Individual,2024-04-11,Reklama
+498,Eldor Saidov,Erkak,1986-12-28,5,Individual,2023-11-27,Reklama
+499,Dilnoza Saidova,Ayol,1977-06-19,9,Individual,2024-02-23,Reklama
+500,Nigora Karimova,Ayol,2006-11-26,3,Individual,2024-08-31,Do'st tavsiyasi
+501,Otabek Nazarov,Erkak,2008-02-11,6,Individual,2024-02-11,Reklama
+502,Feruza Umarova,Ayol,1995-03-27,3,Individual,2025-03-31,Reklama
+503,Ipak Yo'li MChJ-81,,,6,Business,2023-02-21,Reklama
+504,Gulnora Mamatova,Ayol,1978-12-11,1,Individual,2024-11-28,Offis
+505,Iroda Normatova,Ayol,1980-10-10,9,Individual,2025-07-20,Reklama
+506,Akmal Saidov,Erkak,1989-08-20,9,Individual,2023-09-24,Onlayn
+507,Barno Sobirova,Ayol,1979-05-19,2,Individual,2024-05-16,Onlayn
+508,Aziz Saidov,Erkak,2003-08-20,13,Individual,2025-11-12,Offis
+509,Nargiza Saidova,Ayol,1991-11-16,1,Individual,2024-07-25,Reklama
+510,Sitora Xolmatova,Ayol,1998-01-07,8,Individual,2024-12-10,Offis
+511,Ulug'bek Rahimov,Erkak,1988-01-31,5,Individual,2023-09-04,Offis
+512,Gulnora Ismoilova,Ayol,1991-04-01,2,Individual,2024-03-28,Offis
+513,Yulduz Abdullayeva,Ayol,2009-09-08,2,Individual,2025-09-08,Reklama
+514,Nigora Saidova,Ayol,1991-05-16,10,Individual,2023-05-21,Do'st tavsiyasi
+515,Bahor Tekstil MChJ-12,,,14,Business,2023-05-07,Offis
+516,Akmal Normatov,Erkak,1992-12-13,7,Individual,2025-04-15,Do'st tavsiyasi
+517,Sifat Print MChJ-50,,,2,Business,2024-04-15,Reklama
+518,Nigora Nazarova,Ayol,2001-11-21,1,Individual,2024-06-14,Reklama
+519,Nodir Sobirov,Erkak,2006-01-15,3,Individual,2025-02-13,Offis
+520,Nurbek Ergashev,Erkak,1972-12-25,2,Individual,2023-12-16,Onlayn
+521,Gulnora Umarova,Ayol,1989-09-03,9,Individual,2024-07-07,Offis
+522,Sifat Print MChJ-59,,,1,Business,2023-07-08,Reklama
+523,Madina Tursunova,Ayol,1987-05-29,4,Individual,2025-02-18,Onlayn
+524,Sardor Aliyev,Erkak,1987-02-18,10,Individual,2025-07-03,Onlayn
+525,Zamin Qurilish MChJ-73,,,2,Business,2024-07-07,Onlayn
+526,Ulug'bek Mirzayev,Erkak,2006-11-22,14,Individual,2025-03-27,Do'st tavsiyasi
+527,Ozoda Abdullayeva,Ayol,1989-11-11,1,Individual,2024-02-22,Offis
+528,Abdulla Xolmatov,Erkak,1972-03-21,2,Individual,2024-03-22,Onlayn
+529,Gulnora Sharipova,Ayol,2002-03-22,3,Individual,2025-01-15,Offis
+530,Feruza Nazarova,Ayol,1991-07-12,13,Individual,2025-05-21,Reklama
+531,Ipak Yo'li MChJ-30,,,5,Business,2023-04-26,Onlayn
+532,Kamol Rahimov,Erkak,1987-09-12,1,Individual,2024-01-01,Do'st tavsiyasi
+533,Otabek Abdullayev,Erkak,1975-10-21,1,Individual,2025-06-17,Do'st tavsiyasi
+534,Farrux Sobirov,Erkak,2008-03-12,1,Individual,2024-03-12,Offis
+535,Sevara Tursunova,Ayol,1988-05-09,2,Individual,2024-12-25,Onlayn
+536,Sardor Xolmatov,Erkak,2000-11-03,9,Individual,2023-01-27,Do'st tavsiyasi
+537,Mohira Mirzayeva,Ayol,1979-10-10,1,Individual,2025-08-24,Reklama
+538,Sanjar Sharipov,Erkak,2001-11-10,4,Individual,2023-08-15,Reklama
+539,Lola Tursunova,Ayol,2004-09-17,1,Individual,2024-02-07,Do'st tavsiyasi
+540,Iroda Sobirova,Ayol,1993-07-07,2,Individual,2024-10-02,Offis
+541,Durdona Nazarova,Ayol,1979-10-29,8,Individual,2024-02-03,Onlayn
+542,Kamol Mirzayev,Erkak,2009-05-14,8,Individual,2025-05-14,Reklama
+543,Mega Savdo MChJ-12,,,10,Business,2025-03-10,Onlayn
+544,Munisa Normatova,Ayol,2008-09-12,4,Individual,2024-09-12,Offis
+545,Kamol Umarov,Erkak,2008-07-15,14,Individual,2024-07-15,Reklama
+546,Dilnoza Ergasheva,Ayol,1984-06-10,3,Individual,2023-06-29,Offis
+547,Malika Abdullayeva,Ayol,1982-02-20,9,Individual,2023-11-04,Onlayn
+548,Nurbek Tursunov,Erkak,2003-07-17,10,Individual,2024-04-25,Onlayn
+549,Iroda Saidova,Ayol,1992-02-15,14,Individual,2024-10-03,Reklama
+550,Behzod Hasanov,Erkak,1993-10-02,6,Individual,2023-07-17,Offis
+551,Kamol Mamatov,Erkak,1991-10-21,9,Individual,2023-02-13,Offis
+552,Registon Cafe MChJ-68,,,4,Business,2024-06-24,Offis
+553,Yulduz Ismoilova,Ayol,1964-04-14,3,Individual,2023-06-02,Offis
+554,Javohir Nazarov,Erkak,1982-08-06,11,Individual,2025-09-26,Onlayn
+555,Sifat Print MChJ-4,,,4,Business,2024-07-22,Reklama
+556,Dilshod Qodirov,Erkak,1996-11-09,7,Individual,2023-05-25,Reklama
+557,Nilufar Sharipova,Ayol,1992-05-14,1,Individual,2023-09-09,Offis
+558,Dilshod Hasanov,Erkak,1967-10-08,1,Individual,2023-05-05,Reklama
+559,Durdona Umarova,Ayol,1992-05-06,3,Individual,2025-03-06,Do'st tavsiyasi
+560,Zarina Normatova,Ayol,1991-07-30,7,Individual,2025-08-23,Do'st tavsiyasi
+561,Nurbek Karimov,Erkak,2006-02-06,3,Individual,2025-06-20,Do'st tavsiyasi
+562,Sherzod Normatov,Erkak,1989-06-29,7,Individual,2025-06-10,Onlayn
+563,Sardor Mamatov,Erkak,1992-11-14,7,Individual,2025-04-03,Reklama
+564,Yulduz Hasanova,Ayol,1992-05-06,7,Individual,2025-11-08,Onlayn
+565,Kamola Ergasheva,Ayol,1990-12-30,5,Individual,2023-07-14,Onlayn
+566,Ipak Yo'li MChJ-4,,,1,Business,2023-10-11,Do'st tavsiyasi
+567,Nilufar Nazarova,Ayol,1983-10-28,9,Individual,2023-02-23,Reklama
+568,Sardor Rahimov,Erkak,1987-03-25,7,Individual,2025-04-25,Offis
+569,Farrux Mirzayev,Erkak,2003-04-17,4,Individual,2024-12-14,Offis
+570,Abdulla Umarov,Erkak,1987-11-22,1,Individual,2023-06-26,Offis
+571,Yangi Asr MChJ-84,,,6,Business,2023-07-22,Offis
+572,Jasur Nazarov,Erkak,2008-04-17,1,Individual,2024-04-17,Onlayn
+573,Munisa Mamatova,Ayol,1993-10-06,6,Individual,2025-10-30,Offis
+574,Ipak Yo'li MChJ-28,,,2,Business,2023-11-12,Offis
+575,Dilshod Aliyev,Erkak,2004-10-27,1,Individual,2023-05-11,Reklama
+576,Aziz Tursunov,Erkak,1985-01-12,3,Individual,2023-09-19,Onlayn
+577,Barno Yusupova,Ayol,1975-04-26,13,Individual,2025-01-23,Onlayn
+578,Sanjar Aliyev,Erkak,1977-04-05,8,Individual,2025-09-09,Reklama
+579,Ulug'bek Sharipov,Erkak,1980-07-27,2,Individual,2025-08-10,Onlayn
+580,Ozoda Saidova,Ayol,1986-12-13,8,Individual,2025-02-22,Offis
+581,Lola Mamatova,Ayol,1979-04-05,2,Individual,2023-11-25,Onlayn
+582,Sifat Print MChJ-60,,,3,Business,2024-09-06,Offis
+583,Sitora Ergasheva,Ayol,1972-09-17,12,Individual,2023-05-14,Offis
+584,Feruza Saidova,Ayol,1985-09-28,7,Individual,2024-03-12,Offis
+585,Munisa Karimova,Ayol,1977-04-15,14,Individual,2024-03-25,Onlayn
+586,Iroda Rasulova,Ayol,1994-02-04,5,Individual,2024-07-31,Do'st tavsiyasi
+587,Durdona Mamatova,Ayol,1987-07-12,8,Individual,2024-06-13,Do'st tavsiyasi
+588,Shahnoza Normatova,Ayol,1979-09-23,4,Individual,2023-10-22,Onlayn
+589,Eldor Aliyev,Erkak,1982-08-12,2,Individual,2024-08-14,Onlayn
+590,Dilshod Hasanov,Erkak,2008-06-20,4,Individual,2025-08-30,Onlayn
+591,Munisa Umarova,Ayol,1981-10-06,6,Individual,2023-08-29,Onlayn
+592,Nigora Mamatova,Ayol,1988-01-02,11,Individual,2025-08-31,Reklama
+593,Behzod Sobirov,Erkak,1991-05-09,4,Individual,2025-07-09,Onlayn
+594,Yulduz Yusupova,Ayol,1998-03-21,3,Individual,2025-07-27,Onlayn
+595,Doniyor Rasulov,Erkak,2008-05-07,5,Individual,2024-08-31,Offis
+596,Nigora Yusupova,Ayol,1977-03-15,8,Individual,2024-03-05,Offis
+597,Gulnora Yusupova,Ayol,1982-09-29,1,Individual,2023-09-20,Reklama
+598,Eldor Aliyev,Erkak,2004-03-13,7,Individual,2023-04-03,Reklama
+599,Registon Cafe MChJ-25,,,1,Business,2023-03-01,Onlayn
+600,Zilola Nazarova,Ayol,1987-08-08,4,Individual,2025-09-20,Onlayn
+601,Dilnoza Yusupova,Ayol,1981-10-25,9,Individual,2023-04-30,Onlayn
+602,Bahor Tekstil MChJ-87,,,7,Business,2024-03-02,Reklama
+603,Sifat Print MChJ-49,,,12,Business,2023-02-11,Offis
+604,Sevara Sharipova,Ayol,1998-01-02,2,Individual,2023-07-17,Onlayn
+605,Iroda Xolmatova,Ayol,1985-10-31,14,Individual,2025-03-22,Offis
+606,Jamshid Nazarov,Erkak,1983-08-19,1,Individual,2023-10-24,Offis
+607,Sharq Logistika MChJ-27,,,7,Business,2023-10-08,Offis
+608,Sherzod Sobirov,Erkak,1987-11-07,1,Individual,2024-07-24,Reklama
+609,Mohira Ergasheva,Ayol,1983-12-05,1,Individual,2024-05-17,Onlayn
+610,Hilola Hasanova,Ayol,1980-03-26,12,Individual,2023-05-24,Do'st tavsiyasi
+611,Aziz Karimov,Erkak,1977-01-20,1,Individual,2024-07-26,Onlayn
+612,Humoyun Rahimov,Erkak,1985-09-02,3,Individual,2024-05-02,Onlayn
+613,Mohira Nazarova,Ayol,1991-07-24,1,Individual,2024-04-16,Do'st tavsiyasi
+614,Aziz Abdullayev,Erkak,1990-01-13,2,Individual,2025-02-10,Onlayn
+615,Munisa Aliyeva,Ayol,2006-10-14,14,Individual,2024-02-07,Offis
+616,Mirzo Mirzayev,Erkak,1992-10-30,3,Individual,2025-06-08,Onlayn
+617,Kamol Tursunov,Erkak,1992-08-25,1,Individual,2024-06-18,Do'st tavsiyasi
+618,Doniyor Ismoilov,Erkak,1987-04-28,7,Individual,2024-05-27,Offis
+619,Bobur Umarov,Erkak,1989-11-02,9,Individual,2025-01-27,Do'st tavsiyasi
+620,Yulduz Xolmatova,Ayol,1970-12-09,4,Individual,2024-03-15,Offis
+621,Aziz Sharipov,Erkak,1992-04-17,11,Individual,2025-03-22,Do'st tavsiyasi
+622,Malika Qodirova,Ayol,1971-09-15,1,Individual,2025-01-22,Do'st tavsiyasi
+623,Yulduz Abdullayeva,Ayol,2009-09-24,13,Individual,2025-09-24,Onlayn
+624,Akmal Hasanov,Erkak,1979-05-14,1,Individual,2024-08-29,Offis
+625,Otabek Xolmatov,Erkak,1993-02-24,1,Individual,2025-02-27,Offis
+626,Sevara Mamatova,Ayol,1990-09-11,1,Individual,2025-03-22,Onlayn
+627,Shahzod Abdullayev,Erkak,2007-05-14,9,Individual,2025-07-15,Offis
+628,Munisa Karimova,Ayol,1996-01-11,3,Individual,2023-07-21,Reklama
+629,Eldor Karimov,Erkak,1978-06-09,6,Individual,2025-01-25,Reklama
+630,Behzod Xolmatov,Erkak,2004-01-12,1,Individual,2024-11-29,Reklama
+631,Nargiza Umarova,Ayol,1960-01-29,14,Individual,2024-04-25,Reklama
+632,Aziz Hasanov,Erkak,2001-03-19,3,Individual,2025-03-24,Do'st tavsiyasi
+633,Dilshod Xolmatov,Erkak,1984-12-11,6,Individual,2025-02-28,Do'st tavsiyasi
+634,Nargiza Umarova,Ayol,1986-12-15,7,Individual,2023-08-03,Offis
+635,Timur Normatov,Erkak,1974-08-05,12,Individual,2025-07-02,Offis
+636,Barno Yusupova,Ayol,1988-04-25,14,Individual,2025-02-16,Offis
+637,Abdulla Mamatov,Erkak,2009-01-30,5,Individual,2025-01-30,Onlayn
+638,Eldor Hasanov,Erkak,1983-11-01,4,Individual,2024-09-30,Reklama
+639,Otabek Sharipov,Erkak,2007-10-26,7,Individual,2023-10-26,Do'st tavsiyasi
+640,Nodir Aliyev,Erkak,2001-04-27,1,Individual,2025-04-16,Onlayn
+641,Hilola Hasanova,Ayol,1981-04-13,14,Individual,2024-09-16,Offis
+642,Abdulla Qodirov,Erkak,1993-11-19,1,Individual,2023-11-03,Offis
+643,Sanjar Umarov,Erkak,1974-08-03,13,Individual,2025-02-06,Do'st tavsiyasi
+644,Lola Karimova,Ayol,1983-05-08,1,Individual,2024-06-07,Onlayn
+645,Shahzod Karimov,Erkak,1994-03-18,1,Individual,2025-05-08,Reklama
+646,Zilola Ergasheva,Ayol,2000-12-05,6,Individual,2025-08-01,Onlayn
+647,Ozoda Mamatova,Ayol,1980-10-06,7,Individual,2025-06-01,Do'st tavsiyasi
+648,Jamshid Sharipov,Erkak,2003-06-01,8,Individual,2025-10-24,Reklama
+649,Akmal Sobirov,Erkak,1986-09-19,2,Individual,2025-09-11,Offis
+650,Malika Sobirova,Ayol,2001-09-13,3,Individual,2023-05-26,Onlayn
+651,Oltin Vodiy MChJ-92,,,10,Business,2023-10-06,Do'st tavsiyasi
+652,Behzod Rasulov,Erkak,2009-09-29,7,Individual,2025-09-29,Reklama
+653,Sanjar Abdullayev,Erkak,1994-06-15,1,Individual,2024-04-21,Reklama
+654,Dilnoza Qodirova,Ayol,1980-06-26,11,Individual,2025-09-21,Onlayn
+655,Sardor Ergashev,Erkak,1996-05-24,5,Individual,2023-01-24,Offis
+656,Zilola Rasulova,Ayol,1992-01-12,2,Individual,2024-06-16,Offis
+657,Eldor Sobirov,Erkak,1991-05-26,3,Individual,2023-06-30,Offis
+658,Lola Ergasheva,Ayol,2009-05-27,8,Individual,2025-05-27,Offis
+659,Ipak Yo'li MChJ-95,,,4,Business,2025-06-22,Onlayn
+660,Shahzod Nazarov,Erkak,1996-08-06,3,Individual,2023-10-02,Do'st tavsiyasi
+661,Dilshod Mirzayev,Erkak,2002-01-21,1,Individual,2024-12-24,Offis
+662,Mohira Normatova,Ayol,1981-03-27,2,Individual,2024-12-28,Do'st tavsiyasi
+663,Shahnoza Aliyeva,Ayol,1986-05-16,1,Individual,2023-09-26,Reklama
+664,Rustam Qodirov,Erkak,1991-01-06,1,Individual,2023-06-12,Offis
+665,Jasur Mamatov,Erkak,2000-12-19,8,Individual,2023-07-25,Do'st tavsiyasi
+666,Zarina Qodirova,Ayol,1981-01-28,4,Individual,2023-07-22,Reklama
+667,Sharq Logistika MChJ-38,,,7,Business,2024-11-27,Do'st tavsiyasi
+668,Farrux Ergashev,Erkak,1999-12-07,14,Individual,2025-07-27,Offis
+669,Sitora Ergasheva,Ayol,1993-05-06,11,Individual,2025-02-24,Onlayn
+670,Shahzod Rahimov,Erkak,1971-04-03,3,Individual,2025-09-27,Offis
+671,Iroda Tursunova,Ayol,2003-12-25,1,Individual,2024-04-17,Offis
+672,Mirzo Mirzayev,Erkak,1984-07-28,6,Individual,2025-10-22,Onlayn
+673,Sevara Sobirova,Ayol,2008-08-18,4,Individual,2025-07-17,Offis
+674,Otabek Mirzayev,Erkak,1974-08-08,1,Individual,2025-01-10,Onlayn
+675,Behzod Abdullayev,Erkak,1993-11-03,1,Individual,2025-03-21,Offis
+676,Bobur Hasanov,Erkak,1990-06-02,1,Individual,2024-12-23,Onlayn
+677,Sherzod Rahimov,Erkak,1999-01-11,3,Individual,2023-09-03,Offis
+678,Humoyun Mirzayev,Erkak,1992-05-10,2,Individual,2023-01-05,Onlayn
+679,Sherzod Abdullayev,Erkak,1981-11-19,1,Individual,2023-07-02,Offis
+680,Jamshid Sobirov,Erkak,1993-11-16,3,Individual,2024-06-16,Onlayn
+681,Aziz Tursunov,Erkak,1990-12-27,13,Individual,2025-01-23,Reklama
+682,Nargiza Ismoilova,Ayol,1998-04-29,1,Individual,2025-03-23,Reklama
+683,Eldor Sobirov,Erkak,2003-08-16,13,Individual,2023-08-04,Do'st tavsiyasi
+684,Sherzod Qodirov,Erkak,1996-08-09,2,Individual,2025-06-06,Reklama
+685,Registon Cafe MChJ-18,,,10,Business,2024-03-28,Reklama
+686,Eldor Karimov,Erkak,1994-02-16,1,Individual,2023-04-15,Onlayn
+687,Abdulla Sobirov,Erkak,2001-07-06,2,Individual,2023-08-08,Do'st tavsiyasi
+688,Akmal Abdullayev,Erkak,1978-07-20,9,Individual,2024-03-15,Reklama
+689,Barno Nazarova,Ayol,1972-12-11,10,Individual,2024-10-16,Offis
+690,Ozoda Xolmatova,Ayol,1998-03-30,10,Individual,2024-10-21,Offis
+691,Akmal Ismoilov,Erkak,2001-07-13,3,Individual,2025-05-08,Onlayn
+692,Abdulla Normatov,Erkak,1981-01-06,3,Individual,2023-03-09,Do'st tavsiyasi
+693,Iroda Ergasheva,Ayol,1989-06-17,1,Individual,2025-03-01,Onlayn
+694,Madina Yusupova,Ayol,1983-06-07,1,Individual,2024-01-25,Reklama
+695,Nigora Tursunova,Ayol,1994-04-07,6,Individual,2024-12-06,Reklama
+696,Dilshod Mamatov,Erkak,1999-10-14,6,Individual,2023-10-27,Offis
+697,Nilufar Normatova,Ayol,1999-09-13,1,Individual,2023-06-01,Onlayn
+698,Farrux Qodirov,Erkak,2006-10-04,6,Individual,2024-05-28,Reklama
+699,Dilnoza Atelye MChJ-32,,,1,Business,2025-10-27,Onlayn
+700,Timur Rasulov,Erkak,1992-01-27,11,Individual,2023-11-12,Reklama
+701,Hilola Normatova,Ayol,1987-03-06,1,Individual,2024-05-20,Offis
+702,Timur Sobirov,Erkak,1975-04-03,9,Individual,2025-11-04,Offis
+703,Bahor Tekstil MChJ-68,,,5,Business,2025-07-30,Reklama
+704,Ozoda Normatova,Ayol,2008-02-02,2,Individual,2024-02-02,Offis
+705,Malika Tursunova,Ayol,1996-07-03,10,Individual,2025-03-30,Reklama
+706,Doniyor Rasulov,Erkak,2001-07-04,14,Individual,2025-03-19,Do'st tavsiyasi
+707,Timur Qodirov,Erkak,2001-11-25,2,Individual,2023-10-28,Do'st tavsiyasi
+708,Sitora Xolmatova,Ayol,1986-03-26,3,Individual,2024-05-29,Onlayn
+709,Sardor Abdullayev,Erkak,1987-01-05,3,Individual,2024-06-25,Onlayn
+710,Zarina Mirzayeva,Ayol,1976-03-24,2,Individual,2025-07-11,Reklama
+711,Yulduz Saidova,Ayol,1978-01-30,5,Individual,2025-05-11,Offis
+712,Registon Cafe MChJ-67,,,9,Business,2023-02-27,Reklama
+713,Abdulla Sobirov,Erkak,1979-12-24,7,Individual,2023-10-08,Do'st tavsiyasi
+714,Rustam Umarov,Erkak,1980-08-26,3,Individual,2024-12-23,Onlayn
+715,Sabina Qodirova,Ayol,1983-12-12,8,Individual,2023-02-25,Reklama
+716,Doniyor Karimov,Erkak,1975-07-13,1,Individual,2023-04-09,Onlayn
+717,Kamola Umarova,Ayol,2002-07-09,1,Individual,2025-08-17,Reklama
+718,Ipak Yo'li MChJ-5,,,6,Business,2023-09-22,Onlayn
+719,Sanjar Karimov,Erkak,1982-11-12,1,Individual,2023-12-18,Reklama
+720,Shahzod Saidov,Erkak,2007-05-24,7,Individual,2023-05-24,Onlayn
+721,Lola Abdullayeva,Ayol,1987-08-18,1,Individual,2023-10-09,Reklama
+722,Hilola Abdullayeva,Ayol,2000-07-19,8,Individual,2024-06-11,Offis
+723,Lola Karimova,Ayol,1999-02-24,3,Individual,2024-11-15,Offis
+724,Rustam Karimov,Erkak,1992-03-11,3,Individual,2023-08-12,Offis
+725,Abdulla Sobirov,Erkak,1999-04-10,8,Individual,2024-10-22,Offis
+726,Sifat Print MChJ-22,,,1,Business,2024-01-08,Offis
+727,Eldor Rahimov,Erkak,1970-07-10,5,Individual,2023-01-15,Reklama
+728,Ozoda Sharipova,Ayol,2007-04-09,4,Individual,2025-04-16,Reklama
+729,Sharq Logistika MChJ-14,,,10,Business,2023-11-13,Reklama
+730,Shahzod Rahimov,Erkak,1969-07-29,7,Individual,2023-01-15,Offis
+731,Nurbek Mamatov,Erkak,1974-06-10,1,Individual,2024-07-18,Offis
+732,Iroda Normatova,Ayol,1990-10-06,14,Individual,2025-01-23,Do'st tavsiyasi
+733,Javohir Karimov,Erkak,1981-11-12,14,Individual,2023-05-17,Onlayn
+734,Barno Rasulova,Ayol,2003-08-27,3,Individual,2024-09-07,Offis
+735,Registon Cafe MChJ-74,,,7,Business,2024-06-11,Offis
+736,Kamola Saidova,Ayol,2007-03-03,7,Individual,2023-03-03,Onlayn
+737,Doniyor Mirzayev,Erkak,1992-10-17,3,Individual,2024-06-29,Onlayn
+738,Bobur Rahimov,Erkak,2003-06-25,14,Individual,2025-01-09,Do'st tavsiyasi
+739,Ozoda Umarova,Ayol,1987-04-29,10,Individual,2023-11-09,Do'st tavsiyasi
+740,Otabek Ismoilov,Erkak,1985-08-08,1,Individual,2025-02-16,Reklama
+741,Ozoda Mamatova,Ayol,1969-12-14,1,Individual,2025-04-22,Offis
+742,Akmal Xolmatov,Erkak,1992-02-26,9,Individual,2025-04-17,Offis
+743,Zilola Saidova,Ayol,1999-08-05,9,Individual,2025-08-14,Offis
+744,Shahnoza Yusupova,Ayol,2008-08-04,14,Individual,2025-04-05,Reklama
+745,Shahzod Qodirov,Erkak,1983-03-01,14,Individual,2024-07-07,Onlayn
+746,Feruza Abdullayeva,Ayol,1998-07-25,5,Individual,2024-06-21,Do'st tavsiyasi
+747,Farrux Rahimov,Erkak,1986-11-15,9,Individual,2024-01-23,Reklama
+748,Nargiza Umarova,Ayol,1971-09-09,14,Individual,2024-10-22,Reklama
+749,Shahzod Aliyev,Erkak,1996-11-27,4,Individual,2024-05-05,Onlayn
+750,Zarina Ismoilova,Ayol,1994-12-23,12,Individual,2024-02-02,Onlayn
+751,Nigora Sobirova,Ayol,1980-04-24,5,Individual,2025-03-10,Onlayn
+752,Nargiza Mirzayeva,Ayol,1995-07-11,1,Individual,2025-08-03,Reklama
+753,Akmal Mamatov,Erkak,2002-08-23,1,Individual,2025-11-03,Offis
+754,Jamshid Tursunov,Erkak,1991-02-10,5,Individual,2025-04-04,Offis
+755,Bobur Normatov,Erkak,1977-08-17,1,Individual,2023-07-13,Offis
+756,Yulduz Sharipova,Ayol,1988-12-18,6,Individual,2023-12-24,Onlayn
+757,Abdulla Normatov,Erkak,1997-07-13,3,Individual,2024-08-06,Offis
+758,Doniyor Sharipov,Erkak,1984-10-26,6,Individual,2024-05-08,Reklama
+759,Registon Cafe MChJ-65,,,5,Business,2023-08-29,Offis
+760,Shahzod Aliyev,Erkak,1988-02-24,5,Individual,2024-10-24,Offis
+761,Madina Rahimova,Ayol,1993-10-10,6,Individual,2024-11-10,Onlayn
+762,Bobur Ismoilov,Erkak,1992-05-16,9,Individual,2023-11-22,Onlayn
+763,Kamol Rasulov,Erkak,2000-11-25,1,Individual,2023-03-04,Offis
+764,Sardor Mamatov,Erkak,1963-03-25,1,Individual,2023-10-18,Do'st tavsiyasi
+765,Kamola Sharipova,Ayol,1986-08-02,10,Individual,2023-10-26,Do'st tavsiyasi
+766,Bobur Normatov,Erkak,1988-09-26,5,Individual,2023-07-21,Offis
+767,Mega Savdo MChJ-69,,,14,Business,2025-07-28,Do'st tavsiyasi
+768,Jasur Xolmatov,Erkak,1977-11-15,3,Individual,2025-09-06,Onlayn
+769,Timur Yusupov,Erkak,1976-03-10,5,Individual,2023-04-24,Offis
+770,Bahor Tekstil MChJ-62,,,7,Business,2024-09-01,Reklama
+771,Dilnoza Mirzayeva,Ayol,1996-09-18,8,Individual,2025-02-11,Offis
+772,Rustam Sobirov,Erkak,1985-10-09,3,Individual,2025-10-31,Offis
+773,Dilshod Rasulov,Erkak,1994-12-10,1,Individual,2023-12-12,Do'st tavsiyasi
+774,Ulug'bek Qodirov,Erkak,1972-12-14,2,Individual,2023-05-15,Reklama
+775,Jasur Qodirov,Erkak,2004-03-16,6,Individual,2024-02-25,Reklama
+776,Jasur Nazarov,Erkak,1995-11-29,4,Individual,2023-10-29,Offis
+777,Ozoda Karimova,Ayol,2005-07-03,3,Individual,2023-05-26,Offis
+778,Nilufar Mamatova,Ayol,1990-09-11,1,Individual,2024-03-26,Reklama
+779,Zarina Rasulova,Ayol,1989-04-04,14,Individual,2024-10-15,Reklama
+780,Yulduz Saidova,Ayol,1983-09-30,12,Individual,2023-11-29,Onlayn
+781,Akmal Mamatov,Erkak,1988-02-27,6,Individual,2025-06-05,Offis
+782,Yangi Asr MChJ-28,,,7,Business,2024-04-06,Onlayn
+783,Ozoda Tursunova,Ayol,1990-01-03,9,Individual,2023-12-21,Offis
+784,Jasur Saidov,Erkak,1984-05-27,6,Individual,2024-02-23,Offis
+785,Rustam Mamatov,Erkak,2004-08-20,1,Individual,2023-07-03,Onlayn
+786,Otabek Qodirov,Erkak,1976-10-11,14,Individual,2024-07-28,Onlayn
+787,Eldor Mamatov,Erkak,1974-07-11,3,Individual,2024-11-10,Reklama
+788,Zarina Abdullayeva,Ayol,1988-03-30,6,Individual,2024-11-04,Onlayn
+789,Rustam Nazarov,Erkak,1983-04-22,3,Individual,2025-06-27,Onlayn
+790,Hilola Nazarova,Ayol,2007-05-15,3,Individual,2023-05-15,Offis
+791,Behzod Saidov,Erkak,1988-07-18,6,Individual,2024-05-26,Onlayn
+792,Bobur Sobirov,Erkak,2000-05-15,5,Individual,2023-09-23,Offis
+793,Nodir Ergashev,Erkak,1971-05-10,14,Individual,2025-02-18,Offis
+794,Sardor Qodirov,Erkak,2003-07-20,6,Individual,2024-11-20,Do'st tavsiyasi
+795,Dilshod Karimov,Erkak,2000-09-06,10,Individual,2024-11-18,Onlayn
+796,Ipak Yo'li MChJ-67,,,3,Business,2024-02-02,Reklama
+797,Zilola Qodirova,Ayol,1996-09-09,5,Individual,2023-10-29,Reklama
+798,Jamshid Saidov,Erkak,1988-02-10,8,Individual,2025-11-05,Reklama
+799,Timur Umarov,Erkak,1984-04-03,10,Individual,2023-01-20,Offis
+800,Farrux Sobirov,Erkak,1996-11-20,12,Individual,2025-03-14,Reklama
+801,Nilufar Rasulova,Ayol,1990-03-01,1,Individual,2023-05-12,Onlayn
+802,Shahnoza Hasanova,Ayol,2004-08-29,9,Individual,2025-09-18,Do'st tavsiyasi
+803,Nargiza Umarova,Ayol,2009-06-08,8,Individual,2025-06-08,Offis
+804,Humoyun Saidov,Erkak,2003-09-11,8,Individual,2024-12-08,Reklama
+805,Hilola Qodirova,Ayol,2002-03-27,5,Individual,2025-01-29,Reklama
+806,Zilola Ismoilova,Ayol,2000-11-30,2,Individual,2024-07-05,Onlayn
+807,Nilufar Ergasheva,Ayol,1989-04-18,2,Individual,2024-05-31,Onlayn
+808,Dilnoza Saidova,Ayol,2000-02-16,4,Individual,2025-06-04,Reklama
+809,Nargiza Sharipova,Ayol,1989-10-15,14,Individual,2023-06-29,Reklama
+810,Nodir Umarov,Erkak,1997-01-22,1,Individual,2025-04-27,Onlayn
+811,Nurbek Ergashev,Erkak,1987-02-28,1,Individual,2025-09-25,Onlayn
+812,Eldor Mirzayev,Erkak,1978-09-03,3,Individual,2023-12-10,Do'st tavsiyasi
+813,Sharq Logistika MChJ-13,,,6,Business,2025-06-22,Onlayn
+814,Bobur Saidov,Erkak,1976-11-18,3,Individual,2023-02-22,Offis
+815,Iroda Mirzayeva,Ayol,1973-11-14,4,Individual,2024-08-31,Do'st tavsiyasi
+816,Doniyor Yusupov,Erkak,1996-02-04,3,Individual,2023-06-28,Offis
+817,Jasur Normatov,Erkak,1991-09-13,8,Individual,2024-07-30,Onlayn
+818,Durdona Nazarova,Ayol,1982-10-17,9,Individual,2025-04-17,Reklama
+819,Dilnoza Atelye MChJ-2,,,4,Business,2025-02-26,Reklama
+820,Nargiza Hasanova,Ayol,1992-01-03,9,Individual,2023-09-13,Offis
+821,Sitora Umarova,Ayol,1991-01-30,1,Individual,2024-10-25,Onlayn
+822,Otabek Ergashev,Erkak,1994-12-27,14,Individual,2025-04-10,Offis
+823,Jasur Sharipov,Erkak,2002-08-08,5,Individual,2023-06-08,Offis
+824,Munisa Aliyeva,Ayol,2003-08-22,10,Individual,2024-01-09,Offis
+825,Durdona Mamatova,Ayol,1976-08-24,6,Individual,2023-07-20,Reklama
+826,Sardor Sharipov,Erkak,1986-09-10,9,Individual,2023-09-09,Onlayn
+827,Kamola Aliyeva,Ayol,1986-01-23,4,Individual,2024-04-25,Do'st tavsiyasi
+828,Yulduz Abdullayeva,Ayol,2002-06-23,5,Individual,2024-06-25,Do'st tavsiyasi
+829,Eldor Qodirov,Erkak,1995-12-29,14,Individual,2024-10-21,Onlayn
+830,Sitora Karimova,Ayol,1992-09-07,3,Individual,2023-06-08,Offis
+831,Hilola Rasulova,Ayol,1994-03-31,10,Individual,2025-06-16,Reklama
+832,Silk Road Tour MChJ-23,,,1,Business,2025-08-17,Offis
+833,Rustam Xolmatov,Erkak,1987-06-23,2,Individual,2025-11-01,Offis
+834,Shahzod Sharipov,Erkak,1995-01-05,1,Individual,2023-12-31,Reklama
+835,Abdulla Rasulov,Erkak,1970-04-27,3,Individual,2024-03-29,Offis
+836,Quyosh Energo MChJ-93,,,5,Business,2025-01-02,Do'st tavsiyasi
+837,Mohira Nazarova,Ayol,1978-02-12,3,Individual,2024-01-22,Offis
+838,Jasur Mamatov,Erkak,2002-08-18,6,Individual,2025-05-03,Reklama
+839,Madina Ergasheva,Ayol,1982-09-01,10,Individual,2024-08-29,Offis
+840,Munisa Mirzayeva,Ayol,2003-06-29,6,Individual,2023-08-06,Offis
+841,Feruza Ismoilova,Ayol,2009-08-24,2,Individual,2025-08-24,Onlayn
+842,Iroda Qodirova,Ayol,2001-07-20,10,Individual,2024-05-18,Offis
+843,Nodir Ismoilov,Erkak,1999-05-03,6,Individual,2024-11-07,Onlayn
+844,Nigora Mirzayeva,Ayol,1990-11-24,8,Individual,2024-02-15,Offis
+845,Registon Cafe MChJ-48,,,7,Business,2023-12-07,Onlayn
+846,Nargiza Xolmatova,Ayol,1990-07-15,12,Individual,2023-12-04,Onlayn
+847,Ipak Yo'li MChJ-4,,,8,Business,2024-08-14,Onlayn
+848,Dilshod Normatov,Erkak,1989-05-29,12,Individual,2025-04-14,Offis
+849,Gulnora Ismoilova,Ayol,1983-03-10,14,Individual,2023-03-13,Onlayn
+850,Rustam Tursunov,Erkak,2001-01-19,9,Individual,2024-05-23,Offis
+851,Ozoda Xolmatova,Ayol,1997-04-22,5,Individual,2025-05-29,Onlayn
+852,Shahnoza Ergasheva,Ayol,1983-07-24,1,Individual,2023-05-20,Onlayn
+853,Yulduz Aliyeva,Ayol,2008-07-03,2,Individual,2025-02-15,Offis
+854,Bahor Tekstil MChJ-32,,,6,Business,2025-03-28,Onlayn
+855,Dilnoza Yusupova,Ayol,1992-12-17,6,Individual,2024-07-15,Onlayn
+856,Iroda Yusupova,Ayol,1988-08-28,2,Individual,2024-05-19,Onlayn
+857,Shahnoza Sobirova,Ayol,1995-01-04,4,Individual,2025-05-26,Offis
+858,Baraka Food MChJ-17,,,9,Business,2023-10-25,Offis
+859,Munisa Sobirova,Ayol,1974-04-03,6,Individual,2023-11-10,Offis
+860,Shahnoza Hasanova,Ayol,1996-10-22,5,Individual,2024-07-02,Onlayn
+861,Nigora Rasulova,Ayol,2006-11-11,3,Individual,2024-04-17,Onlayn
+862,Sifat Print MChJ-31,,,6,Business,2025-10-23,Offis
+863,Nurbek Mirzayev,Erkak,2000-03-28,3,Individual,2023-06-30,Do'st tavsiyasi
+864,Sevara Mirzayeva,Ayol,1995-03-01,7,Individual,2024-12-28,Reklama
+865,Sabina Ismoilova,Ayol,1993-10-09,3,Individual,2024-09-25,Offis
+866,Malika Xolmatova,Ayol,1996-03-25,1,Individual,2024-08-28,Reklama
+867,Otabek Rasulov,Erkak,2007-08-18,4,Individual,2025-05-18,Offis
+868,Farrux Ergashev,Erkak,1975-06-28,14,Individual,2024-12-01,Reklama
+869,Sitora Normatova,Ayol,1987-08-15,8,Individual,2023-05-05,Do'st tavsiyasi
+870,Akmal Mirzayev,Erkak,1993-05-06,5,Individual,2023-02-22,Reklama
+871,Munisa Abdullayeva,Ayol,1994-03-19,1,Individual,2025-05-16,Offis
+872,Nurbek Saidov,Erkak,2001-11-20,8,Individual,2024-07-15,Offis
+873,Oltin Vodiy MChJ-29,,,6,Business,2023-08-06,Onlayn
+874,Dilshod Sharipov,Erkak,1993-06-29,9,Individual,2023-08-24,Do'st tavsiyasi
+875,Timur Tursunov,Erkak,1980-12-11,6,Individual,2024-05-24,Reklama
+876,Malika Yusupova,Ayol,1996-10-17,5,Individual,2024-08-08,Do'st tavsiyasi
+877,Mirzo Umarov,Erkak,1984-10-04,12,Individual,2025-09-02,Onlayn
+878,Jasur Rasulov,Erkak,2000-02-07,6,Individual,2025-07-07,Offis
+879,Madina Umarova,Ayol,1993-08-08,6,Individual,2023-03-22,Offis
+880,Rustam Yusupov,Erkak,1988-08-22,11,Individual,2023-06-13,Onlayn
+881,Sabina Umarova,Ayol,1987-05-21,1,Individual,2025-07-19,Offis
+882,Sitora Aliyeva,Ayol,1983-02-18,3,Individual,2024-12-26,Reklama
+883,Ozoda Ismoilova,Ayol,1993-12-10,14,Individual,2024-02-25,Reklama
+884,Nurbek Nazarov,Erkak,1989-06-26,2,Individual,2025-06-16,Do'st tavsiyasi
+885,Otabek Sharipov,Erkak,1978-01-05,8,Individual,2023-08-26,Onlayn
+886,Kamola Tursunova,Ayol,1997-01-05,3,Individual,2023-11-19,Offis
+887,Feruza Qodirova,Ayol,1975-10-28,2,Individual,2025-06-12,Do'st tavsiyasi
+888,Sherzod Ismoilov,Erkak,1997-03-27,3,Individual,2024-06-28,Reklama
+889,Jasur Xolmatov,Erkak,1980-09-28,4,Individual,2024-12-04,Onlayn
+890,Munisa Umarova,Ayol,2001-07-28,1,Individual,2023-08-21,Reklama
+891,Kamola Rasulova,Ayol,1996-10-21,11,Individual,2025-04-30,Onlayn
+892,Dilshod Abdullayev,Erkak,1998-04-02,6,Individual,2023-12-22,Reklama
+893,Sabina Yusupova,Ayol,2000-10-21,3,Individual,2024-10-01,Reklama
+894,Nurbek Sobirov,Erkak,1986-11-06,14,Individual,2024-12-07,Offis
+895,Malika Mirzayeva,Ayol,2003-07-29,8,Individual,2025-05-10,Do'st tavsiyasi
+896,Barno Mamatova,Ayol,1981-03-12,8,Individual,2025-01-27,Reklama
+897,Sevara Umarova,Ayol,1977-04-06,3,Individual,2025-10-07,Offis
+898,Farrux Umarov,Erkak,1999-04-15,13,Individual,2023-07-16,Offis
+899,Bobur Normatov,Erkak,1984-01-19,1,Individual,2025-03-21,Onlayn
+900,Mohira Mirzayeva,Ayol,1987-11-04,1,Individual,2025-09-29,Do'st tavsiyasi
+901,Malika Saidova,Ayol,1993-03-30,9,Individual,2025-01-13,Offis
+902,Jasur Sharipov,Erkak,1983-06-19,5,Individual,2023-08-06,Offis
+903,Timur Abdullayev,Erkak,2009-04-06,9,Individual,2025-04-06,Do'st tavsiyasi
+904,Silk Road Tour MChJ-19,,,5,Business,2023-03-02,Offis
+905,Sifat Print MChJ-60,,,1,Business,2025-11-05,Onlayn
+906,Hilola Abdullayeva,Ayol,2007-07-22,7,Individual,2023-07-22,Onlayn
+907,Baraka Food MChJ-39,,,2,Business,2023-11-16,Onlayn
+908,Abdulla Rahimov,Erkak,1988-01-10,4,Individual,2023-07-27,Reklama
+909,Durdona Karimova,Ayol,2003-11-12,2,Individual,2025-06-27,Onlayn
+910,Sabina Ergasheva,Ayol,1997-04-22,1,Individual,2024-10-08,Do'st tavsiyasi
+911,Sanjar Tursunov,Erkak,1965-07-20,3,Individual,2023-04-26,Onlayn
+912,Dilshod Nazarov,Erkak,1976-01-27,2,Individual,2025-10-22,Onlayn
+913,Timur Ismoilov,Erkak,1986-05-27,7,Individual,2024-10-02,Offis
+914,Feruza Mirzayeva,Ayol,1988-08-24,3,Individual,2025-07-17,Offis
+915,Jasur Sobirov,Erkak,1983-02-13,12,Individual,2024-02-17,Onlayn
+916,Madina Nazarova,Ayol,1982-03-02,2,Individual,2024-11-20,Do'st tavsiyasi
+917,Mega Savdo MChJ-99,,,3,Business,2023-07-08,Offis
+918,Nilufar Rahimova,Ayol,2007-05-06,14,Individual,2023-05-06,Do'st tavsiyasi
+919,Sevara Normatova,Ayol,1975-03-05,1,Individual,2023-11-14,Reklama
+920,Mohira Saidova,Ayol,1986-06-21,2,Individual,2024-01-10,Onlayn
+921,Yangi Asr MChJ-78,,,8,Business,2025-05-10,Onlayn
+922,Timur Mamatov,Erkak,1992-05-02,1,Individual,2024-11-05,Do'st tavsiyasi
+923,Eldor Sobirov,Erkak,1993-10-01,6,Individual,2025-07-12,Do'st tavsiyasi
+924,Shahzod Rasulov,Erkak,1994-08-21,3,Individual,2025-06-12,Do'st tavsiyasi
+925,Kamola Ismoilova,Ayol,1980-05-26,7,Individual,2025-07-21,Offis
+926,Turon Market MChJ-80,,,7,Business,2025-03-19,Do'st tavsiyasi
+927,Rustam Karimov,Erkak,2009-08-18,8,Individual,2025-08-18,Onlayn
+928,Sardor Yusupov,Erkak,1997-03-13,7,Individual,2024-05-16,Onlayn
+929,Hilola Mamatova,Ayol,2009-07-05,8,Individual,2025-07-05,Reklama
+930,Farrux Umarov,Erkak,1986-07-05,2,Individual,2025-02-23,Offis
+931,Iroda Saidova,Ayol,1984-01-27,6,Individual,2024-05-18,Onlayn
+932,Rustam Nazarov,Erkak,1987-01-26,3,Individual,2024-02-26,Reklama
+933,Farrux Saidov,Erkak,2006-01-17,14,Individual,2025-03-01,Onlayn
+934,Timur Normatov,Erkak,1987-08-14,6,Individual,2024-10-21,Do'st tavsiyasi
+935,Durdona Nazarova,Ayol,1995-06-11,5,Individual,2023-11-03,Onlayn
+936,Nurbek Yusupov,Erkak,2002-05-23,3,Individual,2025-03-10,Do'st tavsiyasi
+937,Rustam Yusupov,Erkak,2000-11-23,5,Individual,2025-01-12,Reklama
+938,Kamola Ismoilova,Ayol,1998-07-07,2,Individual,2025-07-07,Reklama
+939,Behzod Rahimov,Erkak,2009-04-14,6,Individual,2025-04-14,Onlayn
+940,Sanjar Umarov,Erkak,1985-11-06,7,Individual,2023-10-04,Onlayn
+941,Malika Sharipova,Ayol,1992-06-03,9,Individual,2024-09-01,Reklama
+942,Bobur Normatov,Erkak,1989-01-01,2,Individual,2024-03-27,Reklama
+943,Timur Tursunov,Erkak,1986-02-05,1,Individual,2025-01-30,Onlayn
+944,Nodir Yusupov,Erkak,1997-06-07,12,Individual,2025-06-06,Onlayn
+945,Lola Sobirova,Ayol,1999-10-16,2,Individual,2024-07-05,Onlayn
+946,Nodir Rahimov,Erkak,1990-07-27,3,Individual,2025-05-15,Offis
+947,Iroda Ergasheva,Ayol,1986-11-05,6,Individual,2024-03-30,Reklama
+948,Kamol Umarov,Erkak,2006-12-06,8,Individual,2025-08-15,Offis
+949,Gulnora Mirzayeva,Ayol,1991-08-20,12,Individual,2025-01-21,Onlayn
+950,Mohira Karimova,Ayol,2001-10-16,2,Individual,2024-12-22,Do'st tavsiyasi
+951,Sardor Abdullayev,Erkak,1986-06-02,5,Individual,2025-02-23,Onlayn
+952,Feruza Hasanova,Ayol,1997-01-09,13,Individual,2025-02-10,Offis
+953,Ulug'bek Normatov,Erkak,1969-09-22,5,Individual,2023-10-18,Offis
+954,Jamshid Ergashev,Erkak,1989-11-09,6,Individual,2023-08-10,Onlayn
+955,Eldor Mirzayev,Erkak,1998-04-28,2,Individual,2024-03-29,Offis
+956,Behzod Ergashev,Erkak,1994-02-09,1,Individual,2025-07-28,Onlayn
+957,Dilshod Abdullayev,Erkak,1985-11-19,3,Individual,2025-03-21,Offis
+958,Ipak Yo'li MChJ-83,,,5,Business,2025-06-17,Offis
+959,Nargiza Rasulova,Ayol,2002-12-14,7,Individual,2025-10-29,Reklama
+960,Jasur Rasulov,Erkak,1992-06-28,9,Individual,2023-02-17,Offis
+961,Iroda Rasulova,Ayol,2001-08-20,11,Individual,2024-05-24,Offis
+962,Nigora Hasanova,Ayol,1987-01-05,11,Individual,2023-10-11,Onlayn
+963,Dilnoza Umarova,Ayol,1988-09-02,12,Individual,2024-07-10,Onlayn
+964,Doniyor Mirzayev,Erkak,1978-06-10,3,Individual,2025-01-28,Offis
+965,Jamshid Abdullayev,Erkak,1990-07-18,6,Individual,2024-08-12,Onlayn
+966,Timur Sharipov,Erkak,1995-03-02,2,Individual,2023-08-19,Offis
+967,Gulnora Hasanova,Ayol,2002-05-12,4,Individual,2023-08-21,Onlayn
+968,Nurbek Karimov,Erkak,1995-04-30,4,Individual,2024-04-29,Onlayn
+969,Turon Market MChJ-44,,,7,Business,2024-08-17,Offis
+970,Feruza Yusupova,Ayol,2009-01-30,14,Individual,2025-01-30,Onlayn
+971,Ulug'bek Xolmatov,Erkak,1967-11-18,12,Individual,2025-10-30,Offis
+972,Dilshod Sharipov,Erkak,1977-03-17,1,Individual,2024-07-15,Do'st tavsiyasi
+973,Mohira Xolmatova,Ayol,1990-04-30,5,Individual,2024-04-15,Offis
+974,Sitora Abdullayeva,Ayol,1986-05-20,9,Individual,2025-02-02,Onlayn
+975,Silk Road Tour MChJ-44,,,8,Business,2023-05-13,Reklama
+976,Nur Servis MChJ-96,,,8,Business,2023-07-14,Onlayn
+977,Hilola Ismoilova,Ayol,1991-08-13,8,Individual,2025-06-11,Onlayn
+978,Quyosh Energo MChJ-70,,,3,Business,2025-10-24,Offis
+979,Hilola Sobirova,Ayol,1999-11-22,4,Individual,2023-11-18,Do'st tavsiyasi
+980,Ulug'bek Qodirov,Erkak,1992-09-02,1,Individual,2025-04-17,Onlayn
+981,Barno Sharipova,Ayol,1992-12-02,9,Individual,2024-02-24,Onlayn
+982,Sherzod Mamatov,Erkak,1994-10-16,14,Individual,2024-02-19,Onlayn
+983,Nigora Tursunova,Ayol,1979-11-22,10,Individual,2024-05-22,Reklama
+984,Dilshod Mamatov,Erkak,1975-10-27,9,Individual,2023-02-04,Onlayn
+985,Ulug'bek Sharipov,Erkak,1994-06-16,3,Individual,2025-07-13,Reklama
+986,Rustam Aliyev,Erkak,2001-08-24,3,Individual,2023-02-02,Offis
+987,Madina Karimova,Ayol,2003-05-11,3,Individual,2025-07-22,Onlayn
+988,Barno Umarova,Ayol,1988-08-22,6,Individual,2025-05-15,Reklama
+989,Malika Xolmatova,Ayol,1997-05-10,2,Individual,2025-06-08,Do'st tavsiyasi
+990,Nurbek Saidov,Erkak,1991-05-03,5,Individual,2023-12-30,Offis
+991,Durdona Normatova,Ayol,1977-01-14,6,Individual,2024-12-17,Onlayn
+992,Sevara Mirzayeva,Ayol,1993-08-19,2,Individual,2025-03-31,Do'st tavsiyasi
+993,Sharq Logistika MChJ-58,,,12,Business,2024-07-22,Offis
+994,Abdulla Tursunov,Erkak,1993-01-27,5,Individual,2025-03-05,Reklama
+995,Sharq Logistika MChJ-42,,,3,Business,2024-06-22,Do'st tavsiyasi
+996,Madina Yusupova,Ayol,1990-05-24,8,Individual,2025-03-20,Offis
+997,Ulug'bek Mirzayev,Erkak,2003-04-08,3,Individual,2023-05-21,Reklama
+998,Nur Servis MChJ-8,,,3,Business,2025-08-31,Offis
+999,Nodir Xolmatov,Erkak,1994-08-25,1,Individual,2023-11-23,Do'st tavsiyasi
+1000,Sherzod Mamatov,Erkak,2000-05-28,6,Individual,2023-03-22,Onlayn
+1001,Zamin Qurilish MChJ-72,,,7,Business,2024-12-23,Offis
+1002,Malika Rasulova,Ayol,1990-10-25,7,Individual,2024-05-11,Offis
+1003,Nurbek Mamatov,Erkak,1993-02-04,11,Individual,2025-04-06,Onlayn
+1004,Nodir Karimov,Erkak,2001-11-05,10,Individual,2025-08-13,Onlayn
+1005,Ulug'bek Normatov,Erkak,1999-11-27,4,Individual,2024-07-15,Do'st tavsiyasi
+1006,Iroda Mamatova,Ayol,1996-01-28,3,Individual,2025-09-16,Do'st tavsiyasi
+1007,Sifat Print MChJ-27,,,1,Business,2023-07-12,Offis
+1008,Nilufar Karimova,Ayol,1995-03-14,11,Individual,2024-07-12,Reklama
+1009,Nurbek Saidov,Erkak,2003-11-17,1,Individual,2024-11-06,Do'st tavsiyasi
+1010,Abdulla Sobirov,Erkak,2008-02-11,9,Individual,2025-02-18,Offis
+1011,Iroda Hasanova,Ayol,1997-12-21,4,Individual,2024-10-07,Onlayn
+1012,Yulduz Hasanova,Ayol,2009-04-28,1,Individual,2025-04-28,Do'st tavsiyasi
+1013,Sitora Tursunova,Ayol,1976-10-01,11,Individual,2025-02-09,Do'st tavsiyasi
+1014,Nodir Abdullayev,Erkak,1998-01-01,5,Individual,2023-07-01,Reklama
+1015,Sitora Mirzayeva,Ayol,1996-05-05,4,Individual,2025-06-28,Offis
+1016,Kamol Karimov,Erkak,1969-10-01,11,Individual,2025-06-26,Onlayn
+1017,Aziz Karimov,Erkak,2007-10-28,7,Individual,2023-10-28,Reklama
+1018,Durdona Mirzayeva,Ayol,1998-01-03,7,Individual,2024-05-22,Do'st tavsiyasi
+1019,Lola Hasanova,Ayol,1984-08-15,2,Individual,2024-03-30,Reklama
+1020,Ulug'bek Saidov,Erkak,1995-09-25,14,Individual,2024-04-28,Reklama
+1021,Behzod Sobirov,Erkak,1993-08-04,10,Individual,2025-05-07,Offis
+1022,Ipak Yo'li MChJ-50,,,3,Business,2023-09-25,Offis
+1023,Akmal Sharipov,Erkak,1994-02-12,10,Individual,2024-07-09,Offis
+1024,Akmal Ismoilov,Erkak,1988-01-12,9,Individual,2025-08-26,Do'st tavsiyasi
+1025,Mirzo Sharipov,Erkak,2001-06-02,1,Individual,2023-07-07,Do'st tavsiyasi
+1026,Yangi Asr MChJ-90,,,3,Business,2024-07-30,Onlayn
+1027,Aziz Ismoilov,Erkak,1997-03-12,11,Individual,2025-08-27,Onlayn
+1028,Zilola Hasanova,Ayol,1985-08-21,7,Individual,2025-10-21,Onlayn
+1029,Nargiza Xolmatova,Ayol,1989-03-02,6,Individual,2023-12-30,Do'st tavsiyasi
+1030,Nurbek Yusupov,Erkak,2007-08-14,1,Individual,2023-08-14,Do'st tavsiyasi
+1031,Rustam Mirzayev,Erkak,1986-09-28,8,Individual,2024-05-25,Do'st tavsiyasi
+1032,Sherzod Sharipov,Erkak,2005-03-01,11,Individual,2025-05-19,Do'st tavsiyasi
+1033,Nigora Xolmatova,Ayol,1991-12-09,3,Individual,2023-03-21,Reklama
+1034,Ulug'bek Xolmatov,Erkak,1981-11-04,7,Individual,2025-07-28,Offis
+1035,Sevara Mamatova,Ayol,1984-10-13,3,Individual,2024-09-07,Do'st tavsiyasi
+1036,Nurbek Aliyev,Erkak,1985-12-02,2,Individual,2025-01-31,Onlayn
+1037,Gulnora Normatova,Ayol,1975-07-05,2,Individual,2024-01-27,Onlayn
+1038,Zarina Mirzayeva,Ayol,1983-03-27,1,Individual,2023-05-08,Onlayn
+1039,Ipak Yo'li MChJ-14,,,14,Business,2024-06-15,Onlayn
+1040,Yangi Asr MChJ-69,,,3,Business,2025-07-07,Offis
+1041,Feruza Sobirova,Ayol,1989-12-05,3,Individual,2023-01-27,Reklama
+1042,Otabek Mirzayev,Erkak,1985-09-22,6,Individual,2023-02-21,Offis
+1043,Sherzod Saidov,Erkak,1976-12-22,1,Individual,2024-07-17,Onlayn
+1044,Nigora Tursunova,Ayol,1991-03-13,1,Individual,2023-06-16,Reklama
+1045,Sitora Sharipova,Ayol,2002-07-11,3,Individual,2024-09-17,Offis
+1046,Rustam Qodirov,Erkak,1997-07-30,4,Individual,2023-09-10,Offis
+1047,Eldor Mamatov,Erkak,1987-06-26,5,Individual,2025-02-25,Reklama
+1048,Ozoda Ismoilova,Ayol,1980-04-28,3,Individual,2023-11-19,Reklama
+1049,Behzod Hasanov,Erkak,1971-08-14,12,Individual,2023-06-02,Offis
+1050,Abdulla Ismoilov,Erkak,1993-11-04,1,Individual,2023-11-22,Do'st tavsiyasi
+1051,Nurbek Rasulov,Erkak,1978-12-17,9,Individual,2024-01-02,Offis
+1052,Nodir Ergashev,Erkak,1982-01-05,3,Individual,2023-09-14,Reklama
+1053,Doniyor Sharipov,Erkak,1998-12-09,8,Individual,2025-03-08,Onlayn
+1054,Hilola Mamatova,Ayol,1996-05-26,13,Individual,2025-10-14,Onlayn
+1055,Zilola Sharipova,Ayol,2008-11-27,3,Individual,2024-11-27,Do'st tavsiyasi
+1056,Lola Nazarova,Ayol,1977-07-05,1,Individual,2025-04-21,Offis
+1057,Akmal Qodirov,Erkak,1972-03-10,7,Individual,2023-08-13,Onlayn
+1058,Madina Qodirova,Ayol,1996-04-29,5,Individual,2024-09-06,Onlayn
+1059,Lola Xolmatova,Ayol,1983-09-21,4,Individual,2024-12-26,Offis
+1060,Jamshid Hasanov,Erkak,1993-05-21,5,Individual,2024-06-26,Do'st tavsiyasi
+1061,Nilufar Mirzayeva,Ayol,2006-10-08,1,Individual,2025-09-04,Onlayn
+1062,Jasur Saidov,Erkak,1993-08-01,14,Individual,2023-10-29,Offis
+1063,Ozoda Saidova,Ayol,2008-03-21,8,Individual,2024-03-21,Do'st tavsiyasi
+1064,Hilola Nazarova,Ayol,1991-10-08,8,Individual,2025-02-11,Do'st tavsiyasi
+1065,Dilshod Hasanov,Erkak,1988-10-16,10,Individual,2024-02-05,Do'st tavsiyasi
+1066,Madina Nazarova,Ayol,1984-10-16,6,Individual,2024-05-18,Offis
+1067,Nur Servis MChJ-63,,,1,Business,2025-09-23,Offis
+1068,Sardor Karimov,Erkak,1980-07-29,1,Individual,2024-04-25,Reklama
+1069,Dilshod Aliyev,Erkak,1979-10-23,5,Individual,2023-04-08,Offis
+1070,Behzod Karimov,Erkak,1991-04-17,6,Individual,2023-03-20,Onlayn
+1071,Gulnora Ergasheva,Ayol,1977-12-16,6,Individual,2023-04-28,Onlayn
+1072,Akmal Xolmatov,Erkak,1983-08-23,4,Individual,2025-03-04,Offis
+1073,Barno Xolmatova,Ayol,2007-08-10,3,Individual,2025-03-20,Onlayn
+1074,Timur Ismoilov,Erkak,1999-03-12,5,Individual,2023-10-28,Reklama
+1075,Nigora Tursunova,Ayol,1984-03-31,14,Individual,2024-07-21,Reklama
+1076,Sifat Print MChJ-36,,,5,Business,2023-08-07,Reklama
+1077,Yangi Asr MChJ-26,,,10,Business,2024-08-08,Onlayn
+1078,Humoyun Rahimov,Erkak,2009-07-08,6,Individual,2025-11-09,Do'st tavsiyasi
+1079,Ulug'bek Sobirov,Erkak,1969-05-30,7,Individual,2024-05-26,Onlayn
+1080,Lola Saidova,Ayol,2000-09-21,2,Individual,2023-03-19,Reklama
+1081,Dilnoza Atelye MChJ-82,,,8,Business,2025-07-26,Onlayn
+1082,Zarina Xolmatova,Ayol,1985-04-05,10,Individual,2025-05-09,Onlayn
+1083,Yulduz Saidova,Ayol,1977-10-25,1,Individual,2025-03-27,Offis
+1084,Sardor Tursunov,Erkak,1976-09-12,6,Individual,2024-10-04,Offis
+1085,Sitora Abdullayeva,Ayol,2007-09-22,9,Individual,2025-04-27,Offis
+1086,Behzod Yusupov,Erkak,1985-03-25,2,Individual,2024-10-07,Reklama
+1087,Zilola Ergasheva,Ayol,1991-07-16,4,Individual,2024-03-18,Onlayn
+1088,Zarina Rasulova,Ayol,2004-10-19,8,Individual,2025-10-25,Reklama
+1089,Madina Tursunova,Ayol,1982-03-25,14,Individual,2025-06-29,Offis
+1090,Doniyor Xolmatov,Erkak,1991-11-19,3,Individual,2025-03-22,Do'st tavsiyasi
+1091,Durdona Sobirova,Ayol,1978-10-17,14,Individual,2025-06-10,Offis
+1092,Timur Abdullayev,Erkak,1983-04-23,1,Individual,2023-06-06,Reklama
+1093,Kamol Hasanov,Erkak,1987-08-27,6,Individual,2025-07-02,Onlayn
+1094,Nilufar Rahimova,Ayol,1989-05-25,1,Individual,2025-08-03,Reklama
+1095,Doniyor Karimov,Erkak,1987-06-27,2,Individual,2024-03-12,Reklama
+1096,Munisa Umarova,Ayol,1999-07-03,7,Individual,2024-05-26,Offis
+1097,Sevara Sharipova,Ayol,1991-01-15,6,Individual,2024-05-30,Onlayn
+1098,Jamshid Nazarov,Erkak,1988-06-07,2,Individual,2023-07-22,Reklama
+1099,Humoyun Abdullayev,Erkak,1989-11-15,10,Individual,2025-03-15,Offis
+1100,Nigora Umarova,Ayol,1987-06-15,5,Individual,2024-04-27,Offis
+1101,Gulnora Rahimova,Ayol,1995-01-27,1,Individual,2023-04-04,Offis
+1102,Ulug'bek Ergashev,Erkak,1979-12-11,1,Individual,2024-01-18,Reklama
+1103,Aziz Nazarov,Erkak,1986-10-08,5,Individual,2024-08-06,Offis
+1104,Iroda Mirzayeva,Ayol,1976-05-01,10,Individual,2023-06-14,Onlayn
+1105,Sitora Karimova,Ayol,1989-12-02,2,Individual,2024-09-23,Onlayn
+1106,Munisa Umarova,Ayol,2003-07-05,4,Individual,2025-03-18,Onlayn
+1107,Sevara Sobirova,Ayol,2004-02-29,6,Individual,2025-04-21,Offis
+1108,Barno Tursunova,Ayol,1990-11-10,1,Individual,2025-04-03,Offis
+1109,Sevara Sharipova,Ayol,1984-01-01,2,Individual,2024-07-07,Do'st tavsiyasi
+1110,Baraka Food MChJ-97,,,6,Business,2025-02-17,Onlayn
+1111,Barno Qodirova,Ayol,1975-10-29,3,Individual,2025-09-12,Onlayn
+1112,Mirzo Ismoilov,Erkak,1999-10-21,2,Individual,2025-06-16,Do'st tavsiyasi
+1113,Timur Aliyev,Erkak,1984-07-31,12,Individual,2023-07-09,Offis
+1114,Nurbek Ismoilov,Erkak,2002-08-01,4,Individual,2025-07-03,Reklama
+1115,Nigora Ismoilova,Ayol,1984-10-10,7,Individual,2024-10-16,Reklama
+1116,Javohir Mirzayev,Erkak,2004-12-04,12,Individual,2024-12-03,Onlayn
+1117,Sanjar Normatov,Erkak,2002-11-04,8,Individual,2023-04-12,Reklama
+1118,Sherzod Hasanov,Erkak,1980-06-20,10,Individual,2023-04-07,Onlayn
+1119,Dilshod Nazarov,Erkak,1992-12-17,10,Individual,2024-06-15,Offis
+1120,Malika Rahimova,Ayol,1996-08-18,14,Individual,2025-02-10,Reklama
+1121,Baraka Food MChJ-75,,,8,Business,2023-09-06,Onlayn
+1122,Mirzo Tursunov,Erkak,1980-10-15,7,Individual,2023-04-17,Offis
+1123,Feruza Normatova,Ayol,1991-04-27,7,Individual,2023-08-16,Offis
+1124,Bahor Tekstil MChJ-60,,,1,Business,2024-04-28,Onlayn
+1125,Sherzod Sobirov,Erkak,1986-07-29,4,Individual,2024-09-23,Reklama
+1126,Dilnoza Sobirova,Ayol,1983-03-14,8,Individual,2023-03-24,Do'st tavsiyasi
+1127,Registon Cafe MChJ-68,,,7,Business,2024-12-20,Offis
+1128,Shahzod Saidov,Erkak,1975-03-08,6,Individual,2023-07-17,Offis
+1129,Kamol Mirzayev,Erkak,1994-08-25,7,Individual,2023-12-04,Do'st tavsiyasi
+1130,Barno Tursunova,Ayol,2002-08-15,2,Individual,2023-08-29,Offis
+1131,Gulnora Qodirova,Ayol,1978-01-19,14,Individual,2024-01-27,Do'st tavsiyasi
+1132,Jamshid Yusupov,Erkak,2000-01-07,2,Individual,2023-10-02,Onlayn
+1133,Nur Servis MChJ-72,,,1,Business,2023-11-16,Do'st tavsiyasi
+1134,Dilnoza Aliyeva,Ayol,1990-05-18,7,Individual,2025-02-25,Onlayn
+1135,Sardor Abdullayev,Erkak,1993-10-12,1,Individual,2023-11-11,Reklama
+1136,Sharq Logistika MChJ-52,,,5,Business,2025-02-08,Offis
+1137,Sifat Print MChJ-98,,,8,Business,2025-04-13,Do'st tavsiyasi
+1138,Oltin Vodiy MChJ-4,,,2,Business,2025-09-01,Reklama
+1139,Baraka Food MChJ-90,,,3,Business,2025-02-17,Reklama
+1140,Kamola Sharipova,Ayol,2004-05-10,7,Individual,2025-08-06,Onlayn
+1141,Sitora Normatova,Ayol,1993-02-26,2,Individual,2024-10-02,Offis
+1142,Durdona Xolmatova,Ayol,1988-07-02,2,Individual,2023-08-16,Do'st tavsiyasi
+1143,Lola Sobirova,Ayol,2009-05-08,3,Individual,2025-05-08,Reklama
+1144,Yangi Asr MChJ-27,,,14,Business,2023-10-09,Do'st tavsiyasi
+1145,Bobur Ismoilov,Erkak,1982-09-01,13,Individual,2023-05-09,Onlayn
+1146,Mohira Hasanova,Ayol,1994-04-03,7,Individual,2023-06-27,Offis
+1147,Shahnoza Xolmatova,Ayol,1994-11-05,6,Individual,2023-01-16,Reklama
+1148,Silk Road Tour MChJ-16,,,4,Business,2023-11-24,Do'st tavsiyasi
+1149,Feruza Mamatova,Ayol,1991-01-01,8,Individual,2024-10-25,Do'st tavsiyasi
+1150,Zarina Sharipova,Ayol,1990-01-21,4,Individual,2024-11-02,Reklama
+1151,Sabina Mamatova,Ayol,1990-07-04,9,Individual,2023-08-13,Offis
+1152,Akmal Tursunov,Erkak,1980-11-22,9,Individual,2023-09-29,Offis
+1153,Baraka Food MChJ-16,,,1,Business,2024-10-19,Offis
+1154,Rustam Sharipov,Erkak,1979-07-08,2,Individual,2025-11-10,Offis
+1155,Kamol Mamatov,Erkak,2000-02-15,7,Individual,2024-05-26,Offis
+1156,Madina Hasanova,Ayol,2000-01-12,5,Individual,2025-02-06,Do'st tavsiyasi
+1157,Zilola Saidova,Ayol,1983-07-18,6,Individual,2023-10-06,Onlayn
+1158,Otabek Normatov,Erkak,1991-01-04,11,Individual,2024-01-06,Onlayn
+1159,Nur Servis MChJ-10,,,4,Business,2025-10-28,Reklama
+1160,Madina Aliyeva,Ayol,1991-10-19,1,Individual,2024-04-23,Do'st tavsiyasi
+1161,Jasur Qodirov,Erkak,1989-11-10,4,Individual,2024-07-01,Offis
+1162,Yulduz Tursunova,Ayol,1981-11-02,4,Individual,2023-08-06,Reklama
+1163,Abdulla Sharipov,Erkak,1975-04-10,12,Individual,2025-09-10,Reklama
+1164,Kamola Ismoilova,Ayol,1982-08-23,1,Individual,2023-06-01,Reklama
+1165,Sardor Sharipov,Erkak,1987-04-19,12,Individual,2025-11-11,Onlayn
+1166,Javohir Rasulov,Erkak,1983-08-15,4,Individual,2025-10-26,Offis
+1167,Feruza Ergasheva,Ayol,1971-08-12,1,Individual,2024-02-29,Do'st tavsiyasi
+1168,Iroda Normatova,Ayol,1986-04-29,12,Individual,2024-09-27,Onlayn
+1169,Sitora Sobirova,Ayol,1984-03-14,7,Individual,2023-09-26,Offis
+1170,Nodir Ismoilov,Erkak,1980-05-25,6,Individual,2025-07-31,Onlayn
+1171,Lola Abdullayeva,Ayol,2007-12-25,8,Individual,2024-08-18,Do'st tavsiyasi
+1172,Sardor Ismoilov,Erkak,1986-05-17,1,Individual,2024-04-13,Reklama
+1173,Zilola Saidova,Ayol,1995-04-18,3,Individual,2023-02-06,Onlayn
+1174,Sevara Sobirova,Ayol,1986-09-07,6,Individual,2023-03-20,Reklama
+1175,Jamshid Hasanov,Erkak,2008-07-13,9,Individual,2025-07-10,Reklama
+1176,Nigora Hasanova,Ayol,1983-03-07,1,Individual,2023-04-30,Reklama
+1177,Aziz Sharipov,Erkak,2001-10-15,5,Individual,2024-07-05,Onlayn
+1178,Sitora Normatova,Ayol,1988-07-25,10,Individual,2024-10-04,Onlayn
+1179,Eldor Ismoilov,Erkak,2000-06-05,6,Individual,2025-05-19,Reklama
+1180,Munisa Rahimova,Ayol,2009-03-24,3,Individual,2025-03-24,Do'st tavsiyasi
+1181,Nigora Mamatova,Ayol,1995-09-17,13,Individual,2023-12-14,Reklama
+1182,Javohir Hasanov,Erkak,1988-10-12,9,Individual,2025-07-07,Onlayn
+1183,Lola Ismoilova,Ayol,1984-12-25,12,Individual,2024-08-09,Offis
+1184,Kamola Karimova,Ayol,1991-10-20,8,Individual,2023-06-24,Do'st tavsiyasi
+1185,Javohir Aliyev,Erkak,1994-11-30,3,Individual,2024-01-22,Offis
+1186,Munisa Nazarova,Ayol,1994-04-05,6,Individual,2023-04-01,Onlayn
+1187,Hilola Umarova,Ayol,1985-05-02,8,Individual,2023-06-25,Reklama
+1188,Akmal Yusupov,Erkak,2002-05-23,10,Individual,2023-12-30,Reklama
+1189,Nurbek Normatov,Erkak,1981-03-06,1,Individual,2024-07-30,Onlayn
+1190,Mohira Rahimova,Ayol,1991-05-13,12,Individual,2024-10-19,Offis
+1191,Zarina Xolmatova,Ayol,1993-05-31,5,Individual,2025-03-05,Offis
+1192,Kamol Sobirov,Erkak,2003-05-26,1,Individual,2024-12-11,Onlayn
+1193,Registon Cafe MChJ-15,,,7,Business,2023-11-27,Offis
+1194,Feruza Ergasheva,Ayol,2001-06-01,1,Individual,2023-09-26,Reklama
+1195,Iroda Aliyeva,Ayol,1993-03-11,7,Individual,2024-07-06,Offis
+1196,Kamol Hasanov,Erkak,1990-12-07,6,Individual,2025-10-11,Reklama
+1197,Sardor Ergashev,Erkak,1996-11-01,1,Individual,2024-12-20,Onlayn
+1198,Jamshid Rasulov,Erkak,1988-07-01,5,Individual,2024-07-29,Onlayn
+1199,Rustam Tursunov,Erkak,1984-06-02,6,Individual,2023-08-24,Onlayn
+1200,Kamol Rasulov,Erkak,1976-11-18,4,Individual,2025-03-26,Do'st tavsiyasi
